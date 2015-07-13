@@ -10,3 +10,9 @@
    * [[Development Status]]
 1. [[Programming Model]]
    * [[Entity Model]]
+
+##Getting Involved
+* [[Guidelines]]
+   * [[Roadmap]]
+   * [[Coding Conventions]]
+   * [[Setting Up]]
