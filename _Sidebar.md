@@ -1,6 +1,7 @@
 ## Getting Started
 1. [[Introduction]]
-   * [[Why use NWheels]]
+   * [[Why NWheels]]
+   * [[Hello World]]
 1. [[Architecture]]
    * [[Core and Modules]]
    * [[Core Services]]
