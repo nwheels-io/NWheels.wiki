@@ -1,3 +1,8 @@
+## Background
+* [[Motivation]]
+* [[Requirements]]
+* [[Solution outline]]
+
 ## Feature Explorer
 ### Platform
 1. Kernel
