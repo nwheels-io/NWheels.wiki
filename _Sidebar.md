@@ -31,7 +31,18 @@
 
 ### Building Block Domains
 1. Infrastructure Domains
+   * [[Information Security]]
+   * [[DevOps]]
 1. Business Domains
+   * [[CRM]]
+   * [[E-Commerce]]
+   * [[Accounting]]
+   * [[Stock Management]]
+   * [[Demand/Supply Exchange]]
+   * [[Media-based Marketing]]
+   * [[Forex]]
+   * [[Ticketing, transportation and entertainment]]
+   * [[Online Gaming]]
 
 ### Technology Stack
 1. Database
