@@ -1,6 +1,5 @@
 ## Background
-* [[Motivation]]
-* [[Requirements]]
+* [[Motivation and requirements]]
 * [[Solution outline]]
 
 ## Feature Explorer
@@ -20,7 +19,7 @@
 1. Scalability Foundation
    * [[Zero-configuration reliable clusters]]
    * [[Active/passive redundancy]]
-   * [[Replication/synchronization]]
+   * [[Replication and synchronization]]
    * [[In-memory data grid]]
    * [[Dynamic/elastic membership]]
 
@@ -43,7 +42,7 @@
 
 ### Developer Resources
 1. **[[nwheels.org]]**
-   * [[Landing page/introduction]]
+   * [[Landing page and introduction]]
    * [[Membership registration]]
    * [[Playground]]
    * [[Documentation]]
