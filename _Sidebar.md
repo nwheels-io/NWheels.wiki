@@ -1,6 +1,6 @@
 ## Background
 * [[Motivation and goals]]
-* [[Architecture]]
+* [[High-level architecture]]
 
 ## Feature Explorer
 ### Platform
@@ -40,7 +40,7 @@
 1. Communication Model
    * [[Endpoints]]
    * [[Messages]]
-   * [[Lightweight RPC]]
+   * [[RPC]]
 1. User Interface Model
    * [[UIDL]]
    * [[Toolbox]]
@@ -63,15 +63,34 @@
 
 ### Technology Stack
 1. Database
+   * [[Relational]]
+   * [[No-SQL]]
+   * [[Custom data access]]
 1. User Interface
-1. Communication
+   * [[Web]]
+   * [[Desktop]]
+   * [[Mobile]]
+   * [[Smart TV]]
+   * [[IVR]]
+   * [[Custom presentation technologies]]
+1. Communication Endpoints
+   * [[SOAP over anything]]
+   * [[OData over anything]]
+   * [[HTTP (Web)]]
+   * [[Raw TCP]]
+   * [[Messaging middleware]]
+   * [[Custom protocols]]
 1. Scalability
 1. Services/Libraries
 
 ### Developer Resources
-1. **[[nwheels.org]]**
+1. **nwheels.org**
    * [[Landing page and introduction]]
    * [[Membership registration]]
    * [[Playground]]
    * [[Documentation]]
-   * [[Open project]]
+   * [[Open project - contributors area]]
+1. Popular communities
+   * [[stackoverflow.com]]
+   * [[codeproject.com]]
+   * [[.NET Foundation]]
