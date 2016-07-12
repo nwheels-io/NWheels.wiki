@@ -1,6 +1,6 @@
 ## Background
-* [[Motivation and requirements]]
-* [[Solution outline]]
+* [[Motivation and goals]]
+* [[Architecture]]
 
 ## Feature Explorer
 ### Platform
