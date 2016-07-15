@@ -7,6 +7,7 @@
 1. Kernel
    * [[Dependency injection]]
    * [[Application composition]]
+   * [[Multi-dimensional configuration]]
    * [[Execution lifecycle]]
    * [[Diagnostics]]
    * [[Common helpers]]
@@ -22,8 +23,6 @@
    * [[Replication and synchronization]]
    * [[In-memory data grid]]
    * [[Dynamic/elastic membership]]
-1. Testability
-   * [[Test doubles for unit-testing]]
 
 ### Application Framework
 1. Domain Model
@@ -31,6 +30,7 @@
    * [[POCO and full-power OOP]]
    * [[Multi-dimensional extensibility]]
    * [[RESTful API over domain]]
+   * [[Import/export data]]
 1. Processing Model
    * [[Unit of work]]
    * [[Actors]]
@@ -41,15 +41,23 @@
 1. Communication Model
    * [[Endpoints]]
    * [[Messages]]
-   * [[Services and Clients]]
+   * [[Command/Event]]
 1. User Interface Model
    * [[UIDL]]
    * [[Toolbox]]
    * [[Extensibility]]
-1. Testing Model
+1. Data Collection
+   * [[Application events]]
+   * [[Aggregations]]
+   * [[Thresholds]]
+   * [[Alerts]]
+   * [[Escalations]]
+1. Testing
    * [[Behavior-driven specifications]]
+   * [[Platform test doubles]]
    * [[Domain model testing]]
    * [[End-to-end testing]]
+   * [[UI testing]]
 
 ### Building Block Domains
 1. Infrastructure Domains
@@ -77,7 +85,7 @@
    * [[Mobile]]
    * [[Smart TV]]
    * [[IVR]]
-   * [[Custom presentation technologies]]
+   * [[Custom presentation platform]]
 1. Communication Endpoints
    * [[SOAP over anything]]
    * [[OData over anything]]
@@ -86,7 +94,12 @@
    * [[Messaging middleware]]
    * [[Custom protocols]]
 1. Scalability
+   * [[Service discovery]]
+   * [[Distributed consensus]]
+   * [[Containerization]]
 1. Services/Libraries
+   * [[File formats]]
+   * [[Web services]]
 
 ### Developer Resources
 1. **nwheels.org**
