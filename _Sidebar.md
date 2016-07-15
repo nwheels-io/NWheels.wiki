@@ -25,10 +25,9 @@
 
 ### Application Framework
 1. Domain Model
-   * [[Object contracts]]
-   * [[Full-power OOP]]
-   * [[Multi-dimensional extensibility]]
    * [[Domain-driven design]]
+   * [[POCO and full-power OOP]]
+   * [[Multi-dimensional extensibility]]
    * [[RESTful API over domain]]
 1. Processing Model
    * [[Unit of work]]
@@ -40,7 +39,7 @@
 1. Communication Model
    * [[Endpoints]]
    * [[Messages]]
-   * [[RPC]]
+   * [[Services and Clients]]
 1. User Interface Model
    * [[UIDL]]
    * [[Toolbox]]
