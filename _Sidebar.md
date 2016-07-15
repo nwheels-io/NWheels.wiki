@@ -22,6 +22,8 @@
    * [[Replication and synchronization]]
    * [[In-memory data grid]]
    * [[Dynamic/elastic membership]]
+1. Testability
+   * [[Test doubles for unit-testing]]
 
 ### Application Framework
 1. Domain Model
@@ -44,6 +46,10 @@
    * [[UIDL]]
    * [[Toolbox]]
    * [[Extensibility]]
+1. Testing Model
+   * [[Behavior-driven specifications]]
+   * [[Domain model testing]]
+   * [[End-to-end testing]]
 
 ### Building Block Domains
 1. Infrastructure Domains
