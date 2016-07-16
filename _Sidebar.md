@@ -57,7 +57,7 @@
    * [[Platform test doubles]]
    * [[Domain model testing]]
    * [[End-to-end testing]]
-   * [[UI testing]]
+   * [[UIDL-based testing]]
    * [[Stress/load testing]]
 
 ### Building Block Domains
@@ -88,14 +88,12 @@
    * [[IVR]]
    * [[Custom presentation platform]]
 1. Communication Endpoints
+   * [[Capability matrix]]
+   * [[Web applications]]
    * [[SOAP]]
    * [[OData]]
-   * [[]]
-   * [[Web applications]]
    * [[Messaging middleware]]
-   * [[Transports]]
-   * [[Raw HTTP]]
-   * [[Custom protocols]]
+   * [[Vendor/custom]]
 1. Scalability
    * [[Service discovery]]
    * [[Distributed consensus]]
