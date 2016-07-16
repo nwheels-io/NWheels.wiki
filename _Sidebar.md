@@ -113,7 +113,7 @@
    * [[stackoverflow.com]]
    * [[codeproject.com]]
    * [[.NET Foundation]]
-1. Books
-   * [[Introduction/tutorial book for users]]
-   * [[Advanced techniques book for users]]
-   * [[In-depth internals book for contributors]]
+1. Bools and videos
+   * [[Introduction/tutorials for users]]
+   * [[Advanced techniques for users]]
+   * [[In-depth internals for contributors]]
