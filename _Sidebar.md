@@ -98,6 +98,7 @@
    * [[Service discovery]]
    * [[Distributed consensus]]
    * [[Containerization]]
+   * [[Cloud hosting integration]]
 1. Services/Libraries
    * [[File formats]]
    * [[Service gateways]]
