@@ -46,7 +46,7 @@
    * [[UIDL]]
    * [[Toolbox]]
    * [[Extensibility]]
-1. Data Collection
+1. Run-time Data Collection
    * [[Application events]]
    * [[Aggregations]]
    * [[Thresholds]]
@@ -58,6 +58,7 @@
    * [[Domain model testing]]
    * [[End-to-end testing]]
    * [[UI testing]]
+   * [[Stress/load testing]]
 
 ### Building Block Domains
 1. Infrastructure Domains
@@ -87,11 +88,13 @@
    * [[IVR]]
    * [[Custom presentation platform]]
 1. Communication Endpoints
-   * [[SOAP over anything]]
-   * [[OData over anything]]
-   * [[HTTP (Web)]]
-   * [[Raw TCP]]
+   * [[SOAP]]
+   * [[OData]]
+   * [[]]
+   * [[Web applications]]
    * [[Messaging middleware]]
+   * [[Transports]]
+   * [[Raw HTTP]]
    * [[Custom protocols]]
 1. Scalability
    * [[Service discovery]]
@@ -99,7 +102,7 @@
    * [[Containerization]]
 1. Services/Libraries
    * [[File formats]]
-   * [[Web services]]
+   * [[Service gateways]]
 
 ### Developer Resources
 1. **nwheels.org**
@@ -112,3 +115,7 @@
    * [[stackoverflow.com]]
    * [[codeproject.com]]
    * [[.NET Foundation]]
+1. Books
+   * [[Introduction/tutorial book for users]]
+   * [[Advanced techniques book for users]]
+   * [[In-depth internals book for contributors]]
