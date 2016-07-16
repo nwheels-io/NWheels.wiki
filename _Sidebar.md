@@ -98,7 +98,7 @@
    * [[Service discovery]]
    * [[Distributed consensus]]
    * [[Containerization]]
-   * [[Cloud hosting integration]]
+   * [[IaaS provider integrations]]
 1. Services/Libraries
    * [[File formats]]
    * [[Service gateways]]
