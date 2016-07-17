@@ -22,5 +22,10 @@ Observations made while taking part in various enterprise application developmen
    hit the wall later, as the system grows, more features are requested, and high evolution rate is expected.
    - What happens then, is that either significant resources are invested into re-engineering of the system, or even more resources are invested in proceeding as is. 
 
-
 ## Goals
+
+
+ - Put an end to enormous waste of resources spent by every project on its own. 
+ - Collaborate to build an infrastructural ecosystem that supplies common needs of most of .NET-based enterprise application projects.
+ - Let projects work both right and fast from day one.
+ - Let projects deliver quickly by minimizing developers efforts on most of the tasks, which are repetitive and mechanical rather than unique. 
