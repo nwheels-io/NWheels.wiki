@@ -11,7 +11,7 @@
    - This is true for both the application being developed, and the DevOps/ALM toolchain and processes.
    - Most of developers' efforts are not unique, but rather repetitive and mechanical. 
   
- - Every project invents mostly the same types of wheels for itself. The downside:
+ - Every project attempts to re-invent mostly the same types of wheels for itself. The downside:
    - It takes significant time, budget, and expertise to build reliable wheels of good quality.
    - Most projects have no enough time and not enough people on board with proper background and expertise, in order do build the wheels right. Badly built wheels increase technical risks of the project.
   
@@ -24,11 +24,13 @@
 
 ### Conclusions
 
- - If the efforts spent on non-unique tasks are minimized or eliminated, significant amount of effort will be saved in every project.
+ - If the efforts spent on non-unique tasks are minimized or eliminated, significant amount of work will be saved in every project.
 
- - If an infrastructural ecosystem exists, which - out-of-the-box - supplies common needs and eliminates non-unique tasks, and yet is easily adaptable to requirements of a specific project, the resources and the timeframes required by the project will be reduced dramatically.
+ - If an infrastructural ecosystem exists, which - out-of-the-box - provides A-to-Z answers to common architectural questions, supplies common needs, and eliminates repetitive tasks, and yet is easily adaptable to requirements of a specific project, the resources and the timeframes required by the project will be reduced dramatically.
 
  - Such infrastructural ecosystem will lower the technical risk of the project, as most of the application will be implemented by infrastructure, which is proven to work. Unique features will constitute only a small part of the entire solution, leaving much less space for mistake.
+
+ - Most software vendors cannot afford development of high-quality infrastructure layers up-front. But then it is too late. A ready-to-use infrastructural ecosystem which provides A-to-Z answers to common architectural questions, and supplies out-of-the-box (but yet adjustable) implementations, will resolve this chicken-and-egg situation.
 
 ## Goals
 
