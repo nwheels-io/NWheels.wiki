@@ -30,7 +30,8 @@
 
  - Such infrastructural ecosystem will lower the technical risk of the project, as most of the application will be implemented by infrastructure, which is proven to work. Unique features will constitute only a small part of the entire solution, leaving much less space for mistake.
 
- - Most software vendors cannot afford development of high-quality infrastructure layers up-front. But then it is too late. A ready-to-use infrastructural ecosystem which provides A-to-Z answers to common architectural questions, and supplies out-of-the-box (but yet adjustable) implementations, will resolve this chicken-and-egg situation.
+ - Most software vendors cannot - and should never - afford development of high-quality infrastructure layers up-front. But then it is too late. This is an inevitable chicken-and-egg situation almost every project runs into.
+    - A ready-to-use infrastructural ecosystem, which provides A-to-Z answers to common architectural questions, and supplies out-of-the-box (but yet adjustable) implementations, will come to rescue. Projects will be able to work both fast and right starting at day one.
 
 ## Goals
 
