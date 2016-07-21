@@ -3,39 +3,35 @@
  - _**N**_ stands for .NET
  - _**Wheels**_ stands for wheels being reinvented over and over again by numerous software projects.
 
-## Motivation
+## Observations
 
-### Observations
+ - Commonality in the needs of enterprise application projects is significantly higher than variability
+ - The majority of developers' tasks is not unique, but rather repetitive and mechanical.
+ - Every project attempts to re-invent mostly the same types of wheels for itself, as good as it is possible within the constraints of resources and time.
+ - Startups and application vendors cannot afford development of high-quality infrastructure layers. They have to focus on delivering business value.
+ - Projects that are not based on high-quality infrastructure layers, hit the wall later, as the system grows, and stakeholders' expectations grow even more.
+ 
+## Conclusions
 
- - Commonality in the needs of enterprise application projects is significantly higher than variability.
-   - This is true for both the application being developed, and the DevOps/ALM toolchain and processes.
-   - Most of developers' efforts are not unique, but rather repetitive and mechanical. 
-  
- - Every project attempts to re-invent mostly the same types of wheels for itself. The downside:
-   - It takes significant time, budget, and expertise to build reliable wheels of good quality.
-   - Most projects have no enough time and not enough people on board with proper background and expertise, in order do build the wheels right. Badly built wheels then increase technical risks.
-  
- - Projects that run on a tight budget, and must deliver business value quickly in order to survive (e.g. start-ups), 
-   have no choice but to focus solely on delivering business value, at first stages.
-  
- - Projects that focus solely on delivering business value, and abandon infrastructural efforts, 
-   hit the wall later, as the system grows, more features are requested, and quick evolution is expected.
-   - What happens then, is that either significant resources are invested into re-engineering of the system, or even more resources are invested in proceeding as is. 
+If a high-quality infrastructural ecosystem exists, which:
 
-### Conclusions
+ - Supplies A-to-Z answers to common architectural questions
+ - Provides highly adaptive implementations of common requirements
+ - Provides high-productivity framework for implementation of unique requirements
+ - Minimizes or eliminates developers' efforts invested in non-unique tasks
+ - Deploys ready-to-use ALM/DevOps toolchain
+ - Is easily adaptable to requirements of a specific project
+ - Is built and maintained by open source community
 
- - If the efforts spent on non-unique tasks are minimized or eliminated, significant amount of work will be saved in every project.
+then:
 
- - If an infrastructural ecosystem exists, which - out-of-the-box - supplies common needs, eliminates repetitive tasks, and yet is easily adaptable to requirements of a specific project, then the resources and the timeframes required by the project will be reduced dramatically.
-
- - Such infrastructural ecosystem will lower the technical risk of the project, as most of the application will be implemented by infrastructure, which is proven to work. Unique features will constitute only a small part of the entire solution, leaving much less space for mistake.
-
- - Most software vendors cannot - and should never - afford development of high-quality infrastructure layers up-front. But then it is too late. This is an inevitable chicken-and-egg situation almost every project runs into.
-    - A ready-to-use infrastructural ecosystem, which provides A-to-Z answers to common architectural questions, and supplies out-of-the-box (but yet adjustable) implementations, will come to rescue. Projects will be able to work both fast and right starting at day one.
-
+ - Significant amount of work will be saved; resources and timeframes required by projects will decrease dramatically
+ - The technical risks of the projects will be lowered
+ - The chicken-and-egg situation of avoiding investment in infrastructure layers, but then paying twice for doing so, will be resolved
+ - Projects will be able to work both fast and right starting at day one
+ - The global expertise of enterprise application development will begin to gather in one place
+ - There will be a clear answer to the question: I have an application to build; how do I proceed about that?
+ 
 ## Goals
 
- - Put an end to enormous waste of resources spent by every project on its own. 
- - Collaborate to build an infrastructural ecosystem that supplies common needs of most of .NET-based enterprise application projects.
- - Let projects work both right and fast from day one.
- - Let projects deliver quickly by minimizing developers efforts on most of the tasks, which are repetitive and mechanical rather than unique. 
+ -  
