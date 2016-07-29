@@ -8,6 +8,7 @@
    * [[Application composition]]
    * [[Multi-dimensional configuration]]
    * [[Execution lifecycle]]
+   * [[Aspects]]
    * [[Diagnostics]]
    * [[Common helpers]]
 1. Core Services
@@ -29,23 +30,24 @@
    * [[POCO]]
    * [[Implementation abstraction]]
    * [[Mix-ins]]
+   * [[Object model extensibility]]
 1. Domain Model
    * [[Bounded context]]
    * [[Entity]]
    * [[Value object]]
+   * [[Aggregate]]
    * [[Data transfer object]]
    * [[Transaction script]]
    * [[Query script]]
    * [[Data repository]]
-   * [[Formats and documents]]
-   * [[Import/export]]
+   * [[CQRS]]
    * [[Reporting]]
    * [[Event sourcing]]
-   * [[CQRS]]
    * [[Domain model extensibility]]
 1. Processing Model
    * [[Application service]]
    * [[Unit of work]]
+   * [[Queues]]
    * [[Workflows]]
    * [[Rules]]
    * [[Jobs]]
@@ -57,6 +59,12 @@
    * [[UIDL]]
    * [[Toolbox]]
    * [[UI model extensibility]]
+1. Data representation
+   * [[Formats]]
+   * [[Documents]]
+   * [[Import/export]]
+   * [[Email/print]]
+   * [[Data representation extensibility]]
 1. Semantic Logging & Data Collection
    * [[Application events]]
    * [[Aggregations]]
@@ -71,7 +79,7 @@
    * [[Platform test doubles]]
    * [[Domain model testing]]
    * [[End-to-end testing]]
-   * [[UIDL-based testing]]
+   * [[UI testing]]
    * [[Stress/load testing]]
 
 ### Building Block Domains
@@ -118,7 +126,7 @@
    * [[Service gateways]]
 
 ### Developer Resources
-1. **nwheels.org**
+1. **nwheels.org** powered by NWheels
    * [[Landing page and introduction]]
    * [[Membership registration]]
    * [[Playground]]
@@ -128,7 +136,7 @@
    * [[stackoverflow.com]]
    * [[codeproject.com]]
    * [[.NET Foundation]]
-1. Bools and videos
+1. Books and videos
    * [[Introduction/tutorials for users]]
    * [[Advanced techniques for users]]
    * [[In-depth internals for contributors]]
