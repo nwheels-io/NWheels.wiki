@@ -25,14 +25,15 @@
 
 If a high-quality infrastructural platform exists, which:
 
- - Supplies ready A-to-Z answers to common architectural questions and issues
+ - Supplies ready A-to-Z architecture that answers common questions and concerns
+ - Supplies runtime platform for the architecture
  - Provides highly adaptive implementations of common requirements
  - Provides high-productivity framework for implementation of unique requirements
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
- - Deploys ready-to-use ALM/DevOps toolchain
+ - If necessary, deploys ready-to-use ALM/DevOps toolchain
  - Is easily adaptable to requirements of a specific project
  - Is built and maintained by open source community, which means that:
-   - Quality is not exchanged for any marketing targets
+   - Quality is not exchanged for marketing targets
    - More talents are involved
    - Development is driven by community feedback
 
