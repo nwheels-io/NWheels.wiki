@@ -23,14 +23,14 @@
 
 ## Solution
 
-If a high-quality infrastructural platform exists, which:
+If a high-quality infrastructural ecosystem exists, which:
 
  - Supplies ready A-to-Z architecture that answers common questions and concerns
  - Supplies runtime platform for the architecture
  - Provides highly adaptive implementations of common requirements
  - Provides high-productivity framework for implementation of unique requirements
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
- - If necessary, deploys ready-to-use ALM/DevOps toolchain
+ - Deploys ready-to-use best-practice ALM/DevOps toolchain
  - Is easily adaptable to requirements of a specific project
  - Is built and maintained by open source community, which means that:
    - Quality is not exchanged for marketing targets
@@ -41,7 +41,6 @@ then:
 
  - Significant amounts of work will be saved; resources and timeframes required by projects will decrease dramatically
  - The technical risks of the projects will decrease
- - The chicken-and-egg situation of avoiding investment in infrastructure layers, but then paying twice for doing so, will be resolved
- - Projects will be able to work both fast and right starting at day one
- - The global expertise of enterprise application development will begin to gather in one place
- - There will be a clear answer to the question: I have an application to build; how do I proceed about that?
+ - The chicken-and-egg situation of avoiding investment in infrastructure layers, but then paying twice for doing so, will be resolved. Projects will be able to work both fast and right starting at day one.
+ - It will be easier to quickly react to changes in requirements
+ - The global expertise of implementing enterprise applications will begin to gather in one place
