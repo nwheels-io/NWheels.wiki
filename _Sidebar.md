@@ -5,7 +5,6 @@
 ## Feature Explorer
 ### Platform
 1. Kernel
-   * [[Dependency injection]]
    * [[Application composition]]
    * [[Multi-dimensional configuration]]
    * [[Execution lifecycle]]
@@ -14,44 +13,55 @@
 1. Core Services
    * [[Authorization]]
    * [[Sessions]]
-   * [[Publish/Subscribe]]
+   * [[Messaging]]
+   * [[Endpoints]]
    * [[Caching]]
    * [[Localization]]
-1. Scalability Foundation
-   * [[Zero-configuration reliable clusters]]
+1. Scalability & Reliability Foundation
+   * [[Zero-configuration clusters]]
    * [[Active/passive redundancy]]
    * [[Replication and synchronization]]
    * [[In-memory data grid]]
-   * [[Dynamic/elastic membership]]
+   * [[Dynamic/elastic clusters]]
 
 ### Application Framework
-1. Domain Model
-   * [[Domain-driven design]]
+1. Object Model
    * [[POCO and full-power OOP]]
    * [[Multi-dimensional extensibility]]
-   * [[RESTful API over domain]]
-   * [[Import/export data]]
+1. Domain Model
+   * [[Bounded context]]
+   * [[Entity]]
+   * [[Value object]]
+   * [[Mix-in]]
+   * [[Transaction script]]
+   * [[Query script]]
+   * [[Data repository]]
+   * [[Formats and documents]]
+   * [[Import/export]]
+   * [[Reporting]]
+   * [[Domain model extensibility]]
 1. Processing Model
+   * [[Application service]]
    * [[Unit of work]]
-   * [[Actors]]
    * [[Workflows]]
    * [[Rules]]
    * [[Jobs]]
-   * [[Reporting aggregations]]
-1. Communication Model
-   * [[Endpoints]]
-   * [[Messages]]
-   * [[Command/Event]]
+   * [[Publish/subscribe]]
+   * [[Command/event]]
+   * [[Processing model extensibility]]
 1. User Interface Model
    * [[UIDL]]
    * [[Toolbox]]
-   * [[Extensibility]]
-1. Run-time Data Collection
+   * [[UI model extensibility]]
+1. Semantic Logging & Data Collection
    * [[Application events]]
    * [[Aggregations]]
    * [[Thresholds]]
+   * [[Queries]]
+   * [[Visualizations]]
    * [[Alerts]]
    * [[Escalations]]
+   * [[Semantic logging extensibility]]
 1. Testing
    * [[Behavior-driven specifications]]
    * [[Platform test doubles]]
