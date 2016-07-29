@@ -26,19 +26,22 @@
 
 ### Application Framework
 1. Object Model
-   * [[POCO and full-power OOP]]
-   * [[Multi-dimensional extensibility]]
+   * [[POCO]]
+   * [[Implementation abstraction]]
+   * [[Mix-ins]]
 1. Domain Model
    * [[Bounded context]]
    * [[Entity]]
    * [[Value object]]
-   * [[Mix-in]]
+   * [[Data transfer object]]
    * [[Transaction script]]
    * [[Query script]]
    * [[Data repository]]
    * [[Formats and documents]]
    * [[Import/export]]
    * [[Reporting]]
+   * [[Event sourcing]]
+   * [[CQRS]]
    * [[Domain model extensibility]]
 1. Processing Model
    * [[Application service]]
@@ -48,6 +51,7 @@
    * [[Jobs]]
    * [[Publish/subscribe]]
    * [[Command/event]]
+   * [[Async/await]]
    * [[Processing model extensibility]]
 1. User Interface Model
    * [[UIDL]]
