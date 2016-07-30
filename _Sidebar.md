@@ -6,8 +6,9 @@
 ### Platform
 1. Kernel
    * [[Application composition|feature-explorer-kernel-application-composition]]
+   * [[Meta-type system]]
    * [[Late compilation]]
-   * [[Multi-dimensional configuration]]
+   * [[N-dimensional configuration]]
    * [[Execution lifecycle]]
    * [[Aspects]]
    * [[Diagnostics]]
@@ -15,24 +16,20 @@
 1. Core Services
    * [[Authorization]]
    * [[Sessions]]
-   * [[Messaging]]
    * [[Endpoints]]
+   * [[Messaging]]
    * [[Caching]]
    * [[Localization]]
 1. Scalability & Reliability Foundation
+   * [[Deployment containers]]
    * [[Zero-configuration clusters]]
    * [[Active/passive redundancy]]
    * [[Replication and synchronization]]
+   * [[Load balancing]]
+   * [[Distributed cache]]
    * [[In-memory data grid]]
-   * [[Dynamic/elastic clusters]]
 
 ### Application Framework
-1. Object Model
-   * [[Contract]]
-   * [[POCO body]]
-   * [[Underlying implementation]]
-   * [[Mix-ins]]
-   * [[Object model extensibility]]
 1. Domain Model
    * [[Bounded context]]
    * [[Entity]]
@@ -43,13 +40,13 @@
    * [[Query script]]
    * [[Data repository]]
    * [[Domain event]]
+   * [[REST API]]
    * [[CQRS]]
-   * [[Application service]]
    * [[Reporting]]
    * [[Event sourcing]]
-   * [[Domain model extensibility]]
+   * [[Application facade]]
+   * [[Extensibility]]
 1. Processing Model
-   * [[Application service]]
    * [[Unit of work]]
    * [[Queues]]
    * [[Workflows]]
@@ -58,17 +55,21 @@
    * [[Publish/subscribe]]
    * [[Command/event]]
    * [[Async/await]]
-   * [[Processing model extensibility]]
+   * [[Extensibility]]
 1. User Interface Model
-   * [[UIDL]]
+   * [[UIDL concept]]
+   * [[UIDL components]]
+   * [[UIDL behaviors]]
+   * [[UIDL bindings]]
+   * [[Transparent front-end API]]
    * [[Toolbox]]
-   * [[UI model extensibility]]
+   * [[Extensibility]]
 1. Data representation
    * [[Formats]]
    * [[Documents]]
    * [[Import/export]]
    * [[Email/print]]
-   * [[Data representation extensibility]]
+   * [[Extensibility]]
 1. Semantic Logging & Data Collection
    * [[Application events]]
    * [[Aggregations]]
@@ -77,7 +78,7 @@
    * [[Visualizations]]
    * [[Alerts]]
    * [[Escalations]]
-   * [[Semantic logging extensibility]]
+   * [[Extensibility]]
 1. Testing
    * [[Behavior-driven specifications]]
    * [[Platform test doubles]]
@@ -96,10 +97,10 @@
    * [[Accounting]]
    * [[Stock Management]]
    * [[Demand/Supply Exchange]]
-   * [[Media-based Marketing]]
+   * [[Marketing]]
+   * [[Booking]]
    * [[Forex]]
-   * [[Ticketing, transportation and entertainment]]
-   * [[Online Gaming]]
+   * [[Gaming]]
 
 ### Technology Stack
 1. Database
