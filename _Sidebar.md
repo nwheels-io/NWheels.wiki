@@ -5,7 +5,7 @@
 ## Feature Explorer
 ### Platform
 1. Kernel
-   * [[Application composition]]
+   * [[Application composition|feature-explorer-kernel-application-composition]]
    * [[Late compilation]]
    * [[Multi-dimensional configuration]]
    * [[Execution lifecycle]]
@@ -28,10 +28,10 @@
 
 ### Application Framework
 1. Object Model
-   * [[POCO]]
    * [[Contract]]
-   * [[Implementation abstraction]]
-   * [[Mix-in]]
+   * [[POCO body]]
+   * [[Underlying implementation]]
+   * [[Mix-ins]]
    * [[Object model extensibility]]
 1. Domain Model
    * [[Bounded context]]
