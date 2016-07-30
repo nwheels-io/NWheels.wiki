@@ -8,6 +8,7 @@
  - Commonality in the needs of enterprise application projects is significantly higher than variability.
  - The majority of developers' tasks are not unique, but rather repetitive, derivative, and mechanical.
  - Every project attempts to re-invent mostly the same types of wheels for itself, as good as it is possible within the constraints of resources and time.
+   - This includes picking 3rd party libraries and gluing them together into a working technology stack
  - Application vendors and start-ups cannot afford development of high-quality infrastructure layers. They have to focus on delivering business value, or they risk running out of budget and time.
  - Projects that are not based on high-quality infrastructure layers, hit the wall later, as:
    - the system grows in size and complexity
@@ -20,17 +21,18 @@
  - Proprietary re-invented wheels don't do best in boosting team productivity and creating reliable operations, which compromises project success.
  - Enormous amounts of resources are invested in repetitive and mechanical tasks, resulting in high budgets and long timeframes.
  - Reaction to changes in requirements is slow, because projects drag the ballast of derivative mechanical tasks, which need to be re-done as part of change.
+ - It is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for aforementioned reasons.
 
 ## Solution
 
 If a high-quality infrastructural ecosystem exists, which:
 
  - Supplies ready A-to-Z architecture that answers common questions and concerns
- - Supplies runtime platform for the architecture
- - Provides highly adaptive implementations of common requirements
- - Provides high-productivity framework for implementation of unique requirements
+ - Supplies runtime platform that executes the architecture
+ - Provides highly adaptive implementations of common requirements and domains
+ - Provides high-productivity framework for implementation of unique features
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
- - Deploys ready-to-use best-practice ALM/DevOps toolchain
+ - Deploys ready-to-use ALM/DevOps toolchain based on best known practices
  - Is easily adaptable to requirements of a specific project
  - Is built and maintained by open source community, which means that:
    - Quality is not exchanged for marketing targets
