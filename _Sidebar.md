@@ -6,6 +6,7 @@
 ### Platform
 1. Kernel
    * [[Application composition]]
+   * [[Late compilation]]
    * [[Multi-dimensional configuration]]
    * [[Execution lifecycle]]
    * [[Aspects]]
@@ -28,8 +29,9 @@
 ### Application Framework
 1. Object Model
    * [[POCO]]
+   * [[Contract]]
    * [[Implementation abstraction]]
-   * [[Mix-ins]]
+   * [[Mix-in]]
    * [[Object model extensibility]]
 1. Domain Model
    * [[Bounded context]]
@@ -40,7 +42,9 @@
    * [[Transaction script]]
    * [[Query script]]
    * [[Data repository]]
+   * [[Domain event]]
    * [[CQRS]]
+   * [[Application service]]
    * [[Reporting]]
    * [[Event sourcing]]
    * [[Domain model extensibility]]
