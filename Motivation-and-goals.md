@@ -14,6 +14,8 @@
    - the system grows in size and complexity
    - stakeholders' expectations grow even more
    - lots of real users actually demand availability and reliability of operations
+ - Powerful infrastructure layers are provided by cloud platforms like Microsoft Azure.
+ - Certain architectures and services (for example, in-memory data grid, runtime data collection) are supported by either cloud platform providers, or by expensive 3rd party products. 
 
 ## Problems
 
@@ -21,7 +23,8 @@
  - Proprietary re-invented wheels don't do best in boosting team productivity and creating reliable operations, which compromises project success.
  - Enormous amounts of resources are invested in repetitive and mechanical tasks, resulting in high budgets and long timeframes.
  - Reaction to changes in requirements is slow, because projects drag the ballast of derivative mechanical tasks, which need to be re-done as part of change.
- - It is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for aforementioned reasons.
+ - It is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for reasons already mentioned.
+ - In order to employ architectures like distributed cache, in-memory data grid, or runtime data collection, one has to either develop for a specific cloud (e.g. Microsoft Azure), or pay a high price for a 3rd party product. 
 
 ## Solution
 
