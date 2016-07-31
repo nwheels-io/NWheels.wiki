@@ -7,15 +7,16 @@
 
  - Commonality in the needs of enterprise application projects is significantly higher than variability.
  - The majority of developers' tasks are not unique, but rather repetitive, derivative, and mechanical.
- - Every project attempts to re-invent mostly the same types of wheels for itself, as good as it is possible within the constraints of resources and time.
-   - This includes picking 3rd party libraries and gluing them together into a working technology stack
- - Application vendors and start-ups cannot afford development of high-quality infrastructure layers. They have to focus on delivering business value, or they risk running out of budget and time.
- - Projects that are not based on high-quality infrastructure layers, hit the wall later, as:
+ - There is no single off-the-shelf infrastructural framework that covers typical enterprise application architectures A to Z; there are layer-wise and aspect-wise solutions.
+   - This leaves the projects to sweat over connecting those diverse solutions together, filling in the gaps, and giving answers to uncovered issues and concerns.
+ - Every project strives to re-invent mostly the same types of wheels for itself; lots of projects attempt to  create an infrastructural framework for application features, as good as it is possible within the constraints of resources and time.
+ - Application vendors and start-ups cannot afford development of a high-quality infrastructural framework. They have to focus on delivering business value, or they risk running out of budget and time.
+ - Projects that are not based on a high-quality infrastructural framework, hit the wall later, as:
    - the system grows in size and complexity
    - stakeholders' expectations grow even more
    - lots of real users actually demand availability and reliability of operations
- - Powerful infrastructure layers are provided by cloud platforms like Microsoft Azure.
- - Certain architectures and services (for example, in-memory data grid, runtime data collection) are supported by either cloud platform providers, or by expensive 3rd party products. 
+ - Powerful infrastructural frameworks are provided as part of PaaS by cloud vendors; still, those frameworks only cover certain aspects, rather than architecture A to Z; they also impose vendor lock-in.
+ - Certain architectures and services (for example, in-memory data grid, runtime data collection) are supported by expensive 3rd party products, which lots of projects cannot afford.
 
 ## Problems
 
