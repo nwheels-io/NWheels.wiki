@@ -6,34 +6,37 @@
 ## Observations
 
  - Commonality in the needs of enterprise application projects is significantly higher than variability.
- - The majority of developers' tasks are not unique, but rather repetitive, derivative, and mechanical.
- - There is no single off-the-shelf infrastructural framework that covers typical enterprise application architectures A to Z; there are layer-wise and aspect-wise solutions.
-   - This leaves the projects to sweat over connecting those diverse solutions together, filling in the gaps, and giving answers to uncovered issues and concerns.
- - Every project strives to re-invent mostly the same types of wheels for itself; lots of projects attempt to  create an infrastructural framework for application features, as good as it is possible within the constraints of resources and time.
- - Application vendors and start-ups cannot afford development of a high-quality infrastructural framework. They have to focus on delivering business value, or they risk running out of budget and time.
- - Projects that are not based on a high-quality infrastructural framework, hit the wall later, as:
+ - Solutions to lots of common requirements are captured by well-established patterns and architectural approaches.
+ - The majority of implementation tasks are not unique, but rather repetitive, derivative, and mechanical.
+ - Still, there is no single off-the-shelf framework that covers architecture and implementation of enterprise applications A to Z, while also minimizing efforts invested in non-unique tasks.
+ - Existing infrastructural frameworks and libraries focus each on a specific layer or aspect, or cover only a subset of the architecture. Projects are left to combine their own technology stack out of multiple libraries and frameworks.
+ - Certain architectures and services, such as in-memory data grid or runtime metric collection, are available as 3rd party products, or as part of  PaaS offered by cloud vendors.
+ - Many projects attempt to capture recurring tasks and patterns into infrastructural frameworks of their own, each re-inventing the same wheels, as good as it is possible within the constraints of resources and time.
+ - Application vendors and start-ups cannot afford home-grown infrastructural framework of high quality. They have to focus on delivering business value, or they risk running out of budget and time.
+ - Projects that don't base development on a high-quality infrastructural framework, hit the wall later, as:
    - the system grows in size and complexity
    - stakeholders' expectations grow even more
    - lots of real users actually demand availability and reliability of operations
- - Powerful infrastructural frameworks are provided as part of PaaS by cloud vendors; still, those frameworks only cover certain aspects, rather than architecture A to Z; they also impose vendor lock-in.
- - Certain architectures and services (for example, in-memory data grid, runtime data collection) are supported by expensive 3rd party products, which lots of projects cannot afford.
 
 ## Problems
 
- - The projects cannot work both fast and right starting at day one. This is a chicken-and-egg situation.
- - Proprietary re-invented wheels don't do best in boosting team productivity and creating reliable operations, which compromises project success.
- - Enormous amounts of resources are invested in repetitive and mechanical tasks, resulting in high budgets and long timeframes.
+ - There is a deadlock situation, in which:
+   - on one hand, for teams to sustain high speed and low costs, applications must be based on high-quality infrastructural framework.
+   - on the other hand, application vendors and start-ups cannot afford (and should not attempt) development of their own infrastructural frameworks.
+   - thus, there should be an off-the-shelf A-to-Z infrastructural framework, which teams can use in their projects right from the start - but such framework does not exist.
+ - Proprietary frameworks re-invented by projects on their own within very limiting constraints, don't do best in boosting team productivity and creating reliable operations, which compromises project success.
+ - Enormous amounts of resources are invested in repetitive and mechanical tasks, resulting in high budgets, low stability, and long timeframes.
  - Reaction to changes in requirements is slow, because projects drag the ballast of derivative mechanical tasks, which need to be re-done as part of change.
- - It is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for reasons already mentioned.
- - In order to employ architectures like distributed cache, in-memory data grid, or runtime data collection, one has to either develop for a specific cloud (e.g. Microsoft Azure), or pay a high price for a 3rd party product. 
+ - Beyond initial prototyping, it is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for reasons already mentioned.
+ - 3rd party products that support certain architectures and services, such as in-memory data grid and runtime metric collection, are often too expensive for lots of projects to purchase; such projects have to resort to less appropriate but cheaper solutions.
 
 ## Solution
 
-If a high-quality infrastructural ecosystem exists, which:
+If a high-quality infrastructural framework exists, which:
 
  - Supplies ready A-to-Z architecture that answers common questions and concerns
  - Supplies runtime platform that executes the architecture
- - Provides highly adaptive implementations of common requirements and domains
+ - Provides highly adaptive implementations of common requirements and ready models for common domains
  - Provides high-productivity framework for implementation of unique features
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
  - Deploys ready-to-use ALM/DevOps toolchain based on best known practices
@@ -47,6 +50,7 @@ then:
 
  - Significant amounts of work will be saved; resources and timeframes required by projects will decrease dramatically
  - The technical risks of the projects will decrease
- - The chicken-and-egg situation of avoiding investment in infrastructure layers, but then paying twice for doing so, will be resolved. Projects will be able to work both fast and right starting at day one.
- - It will be easier to quickly react to changes in requirements
+ - The deadlock situation of missing off-the-shelf framework will be resolved. Projects will be able to work both fast and right starting at day one.
+ - Reaction to changes will be quicker and easier.
+ - Prototyping and playing with alternative models will be almost instantaneous.
  - The global expertise of implementing enterprise applications will begin to gather in one place
