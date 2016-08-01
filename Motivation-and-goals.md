@@ -39,6 +39,7 @@ If a high-quality infrastructural framework exists, which:
  - Provides highly adaptive implementations of common requirements and ready models for common domains
  - Provides high-productivity framework for implementation of unique features
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
+ - Supports creation of free-style stunning user interface themes, native to interaction platforms
  - Deploys ready-to-use ALM/DevOps toolchain based on best known practices
  - Is easily adaptable to requirements of a specific project
  - Is built and maintained by open source community, which means that:
