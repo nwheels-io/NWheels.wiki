@@ -27,7 +27,7 @@ The application tier consists of one or more processes, running on one or more s
    - Each instance has one or more replicas. Multiple replicas of the same instance all provide identical functionality, and act as a fail-over cluster with active/passive redundancy. 
    - At any given moment, only one replica of the same instance can be active and actually execute processing. The rest of replicas are in standby mode, and are ready to take over once the active replica fails, or when an administrator explicitly transfers the leadership.
 
-
+[[https://github.com/felix-b/nwheels/blob/v1/Docs/Images/nwheels-architecture-server-side-processes.png|alt=Application tier components]]
 
 ### Client Side
 
