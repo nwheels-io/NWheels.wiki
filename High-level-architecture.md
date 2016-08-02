@@ -1,17 +1,18 @@
 An enterprise application built with NWheels follows typical 3-tier architecture, where the tiers are defined as follows:
 
  - **Presentation** tier
-   - is a thin layer responsible for user interaction.
-   - delegates all other functions to application tier through REST API.
+   - is responsible for interaction with user
+   - executes user interface models defined by the application  
+   - delegates all other functions to application tier through REST API
  - **Application** tier
    - is responsible for execution of processing logic and business rules
    - exposes communication endpoints for UI applications and B2B integrations.
  - **Data** tier 
    - is responsible for persistence of application data.
 
-To put it even simpler, an enterprise application is divided into a server side (application and data tiers) and a client side (presentation tier). 
+To put it even simpler, the application is divided into server side (application and data tiers) and client side (presentation tier). 
 
-It worth nothing that some client applications (for example IVR), are implemented completely by server components, and are deployed on server side.
+It worth nothing that some client apps, such as interactive voice response (IVR), are implemented completely by server components, and belong to server side.
 
 ## Server Side
 
