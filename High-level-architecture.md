@@ -1,19 +1,27 @@
 An enterprise application built with NWheels follows typical 3-tier architecture, where the tiers are defined as follows:
 
- - **Presentation** tier - a thin layer responsible for user interaction; delegates all other functions to business tier.
- - **Business** tier - responsible for execution of processing logic and business rules.
- - **Data** tier - responsible for persistence of application data.
+ - **Presentation** tier
+   - is a thin layer responsible for user interaction.
+   - delegates all other functions to application tier through REST API.
+ - **Application** tier
+   - is responsible for execution of processing logic and business rules
+   - exposes communication endpoints for UI applications and B2B integrations.
+ - **Data** tier 
+   - is responsible for persistence of application data.
 
-In short though, an enterprise application is divided into a server side (Business and Data tiers) and a client side (Presentation tier). 
+To put it even simpler, an enterprise application is divided into a server side (application and data tiers) and a client side (presentation tier). 
+
+It worth nothing that some client applications (for example IVR), are implemented completely by server components, and are deployed on server side.
 
 ### Server Side
 
-Server side is the heart of the application. It consists of one or more processes running on one or more server machines. The processes are organized in a hierarchy as follows:
+Server side is the core part of the application. The application tier consists of one or more processes, running on one or more server machines. 
 
- - Application: represents enterprise application as a whole; this is the root of the hierarchy.
- - Node: is a type of server process; an application consists one or more nodes. For example, an e-commerce application can consist of FrontEnd node that serves requests from web apps, a Transaction node, which manages orders lifecycle, and a Reporting node, which is responsible for producing reports.
- - Instance: is a specialization of Node, so that every Node has one or more Instances.
- - Replica: 
+The processes are classified by node, instance, and replica, as explained below:
+
+ - **Node** is a type of server process. It is characterized by set of loaded modules and features, as well as node-specific configuration settings. An application always consists of one or more nodes.
+ - **Instance** is a specialization of node. While sharing same set of modules and features, different instance of the same node may target different partitions of data, or be integrated with different external systems and services. Instances can also override necessary configuration settings, which they inherit from their node. A node always has one or more instances.
+ - **Replica: 
 
 
 ### Client Side
