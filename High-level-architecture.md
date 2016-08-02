@@ -1,6 +1,10 @@
+An enterprise application built with NWheels follows typical 3-tier architecture, where the tiers are defined as follows:
 
+ - **Presentation** tier - a thin layer responsible for user interaction; delegates all other functions to business tier.
+ - **Business** tier - responsible for execution of processing logic and business rules.
+ - **Data** tier - responsible for persistence of application data.
 
-An enterprise application is divided into a server side and a client side. 
+In short though, an enterprise application is divided into a server side (Business and Data tiers) and a client side (Presentation tier). 
 
 ### Server Side
 
