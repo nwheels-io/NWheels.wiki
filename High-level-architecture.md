@@ -13,11 +13,11 @@ To put it even simpler, an enterprise application is divided into a server side 
 
 It worth nothing that some client applications (for example IVR), are implemented completely by server components, and are deployed on server side.
 
-### Server Side
+## Server Side
 
 Server side is the core part of the application. 
 
-#### Application tier
+### Application tier
 
 The application tier consists of one or more processes, running on one or more server machines. The processes are classified by node, instance, and replica, as explained below:
 
@@ -27,9 +27,14 @@ The application tier consists of one or more processes, running on one or more s
    - Each instance has one or more replicas. Multiple replicas of the same instance all provide identical functionality, and act as a fail-over cluster with active/passive redundancy. 
    - At any given moment, only one replica of the same instance can be active and actually execute processing. The rest of replicas are in standby mode, and are ready to take over once the active replica fails, or when an administrator explicitly transfers the leadership.
 
+The figure below demonstrates an application, which consists of 3 nodes A, B, and C, where:
+  - node A has 2 instances, with 2 replicas each
+  - node B has 1 instance with 3 replicas
+  - node C has a single instance with a single replica
+
 [[https://github.com/felix-b/nwheels/blob/v1/Docs/Images/nwheels-architecture-server-side-processes.png|alt=Application tier components]]
 
-### Client Side
+## Client Side
 
 Client side consists of one or more apps defined in UIDL. It can be implemented in a variety of user interaction platforms. For example, it can be a web browser, a native mobile app, or a desktop GUI app. It can also be a server-side component, like with an IVR app. 
 
