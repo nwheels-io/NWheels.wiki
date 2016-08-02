@@ -22,10 +22,12 @@ Server side is the core part of the application.
 The application tier consists of one or more processes, running on one or more server machines. The processes are classified by node, instance, and replica, as explained below:
 
  - **Node** is a type of server process. It is characterized by set of loaded modules and features, as well as node-specific configuration settings. An application always consists of one or more nodes.
- - **Instance** is a specialization of node. While sharing same set of modules and features, different instances of the same node may target different partitions of data, or be integrated with different external systems. Instances can also override configuration settings, which they inherit from their node. A node always has one or more instances.
+ - **Instance** is a specialization of node. While sharing same set of modules and features, different instances of the same node may target different partitions of data, or be integrated with different external systems, or just balance the load. Instances can also override configuration settings, which they inherit from their node. A node always has one or more instances.
  - **Replica** is the leaf of the hierarchy. It represents a running process in host operating system. 
    - Each instance has one or more replicas. Multiple replicas of the same instance all provide identical functionality, and act as a fail-over cluster with active/passive redundancy. 
    - At any given moment, only one replica of the same instance can be active and actually execute processing. The rest of replicas are in standby mode, and are ready to take over once the active replica fails, or when an administrator explicitly transfers the leadership.
+
+
 
 ### Client Side
 
