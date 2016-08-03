@@ -37,6 +37,23 @@ Presentation tier, also known as _client side_, consists of one or more _client 
 
 > **Disambiguation**: the term _app_, or _client app_, is chosen in order to distinguish between user interface apps and the _application_, which is the enterprise application as a whole. 
 
+Presentation tier can be implemented on various platforms and in different flavors, for example:
+- a desktop app, implemented for Windows, Linux, and Mac
+- a single-page web app with responsive design
+- native mobile app, implemented for Android, iOS, and Windows Phone
+- Smart TV application, implemented for LG, Samsung, and the Smart TV Alliance SDKs
+- IVR (interactive voice recognition) 
+
+> It worth nothing that in contrast to other types of apps, IVR apps are actually implemented by server-side components and run in a server process.
+
+The apps are defined as user interface models, using _UIDL_, which stands for _User Interface Definition Language_. UIDL is explained later in the document. For now, we'll just mention that the responsibility of a client app is:
+- Request user interface model (or simply UIDL) from the application tier
+- Execute user interaction according to the model
+- Request functionality from the application tier when so is prescribed by the model.
+
+
+***
+
 The apps are defined as user interface models, using _UIDL_, which stands for _User Interface Definition Language_. UIDL is a conceptual model, which focuses on:
 - composite structure of the app and its UI parts
 - data binding and interaction between the UI parts
