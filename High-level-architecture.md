@@ -16,13 +16,13 @@ An enterprise application built with NWheels follows typical 3-tier architecture
 
 ### Application tier
 
-The application tier consists of one or more processes, running on one or more server machines. The processes are classified by _node_, _instance_, and _replica_, as explained below:
+Application tier is the core part of the system. It consists of one or more processes, running on one or more server machines. The processes are classified by _node_, _instance_, and _replica_, as explained below:
 
- - **Node** is a type of server process. It is characterized by set of loaded modules and features, as well as node-specific configuration settings. An application always consists of one or more nodes.
- - **Instance** is a specialization of node. While sharing same set of modules and features, different instances of the same node may target different partitions of data, or be integrated with different external systems, or just balance the load. Instances can also override configuration settings, which they inherit from their node. A node always has one or more instances.
- - **Replica** is the leaf of the hierarchy. It represents a running process in host operating system. 
+ - **Node** is a type of server process. It is characterized by a set of loaded modules and features, as well as node-specific configuration values. An application always consists of one or more nodes.
+ - **Instance** is a specialization of node. While sharing same set of modules and features, different instances of the same node may target different partitions of data, or be integrated with different external systems, or just balance the load. Instances can also override configuration values, which they inherit from their node. A node always has one or more instances.
+ - **Replica** is at the leaf level of the hierarchy. It represents a running process in host operating system. 
    - Each instance has one or more replicas. Multiple replicas of the same instance all provide identical functionality, and act as a fail-over cluster with active/passive redundancy. 
-   - At any given moment, only one replica of the same instance can be active and actually execute processing. The rest of replicas are in standby mode, and are ready to take over once the active replica fails, or when an administrator explicitly transfers the leadership.
+   - At any given moment, only one replica of the same instance can be active and actually execute processing. The rest of replicas are in standby mode, ready to take over as soon as the active replica fails, or when an administrator explicitly transfers the leadership.
 
 The figure below demonstrates an application, which consists of 3 nodes A, B, and C, where:
   - node A has 2 instances, with 2 replicas each
@@ -31,9 +31,18 @@ The figure below demonstrates an application, which consists of 3 nodes A, B, an
 
 [[https://github.com/felix-b/nwheels/blob/master/Docs/Images/nwheels-architecture-server-side-processes.png|alt=Processes in application tier]]
 
-### Client tier
+### Presentation tier
 
-Client side consists of one or more apps defined in UIDL. It can be implemented in a variety of user interaction platforms. For example, it can be a web browser, a native mobile app, or a desktop GUI app. It can also be a server-side component, like with an IVR app. 
+Presentation tier, also known as _client side_, consists of one or more _client apps_, or simply _apps_. 
+
+> **Disambiguation**: the term _app_, or _client app_, is chosen in order to distinguish between user interface apps and the _application_, which is the enterprise application as a whole. 
+
+The apps are defined as user interface models, using _User Interface Definition Language_, or _UIDL_. Thus responsibility of a client app is:
+1. Request user interface model from the sever
+1. Execute the model in the app
+
+
+ in UIDL. It can be implemented in a variety of user interaction platforms. For example, it can be a web browser, a native mobile app, or a desktop GUI app. It can also be a server-side component, like with an IVR app. 
 
 The client side is responsible for requesting UIDL definitions of client apps from the server, and running user interface according to those definitions.
 
