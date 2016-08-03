@@ -1,3 +1,5 @@
+## 3-Tier Architecture
+
 An enterprise application built with NWheels follows typical 3-tier architecture, where the tiers are defined as follows:
 
  - **Presentation** tier
@@ -10,17 +12,11 @@ An enterprise application built with NWheels follows typical 3-tier architecture
  - **Data** tier 
    - is responsible for persistence of application data.
 
-To put it even simpler, the application is divided into server side (application and data tiers) and client side (presentation tier). 
-
-It worth nothing that some client apps, such as interactive voice response (IVR), are implemented completely by server components, and belong to server side.
-
-## Server Side
-
-Server side is the core part of the application. 
+[[https://github.com/felix-b/nwheels/blob/master/Docs/Images/nwheels-architecture-3tier.png|alt=3-tier architecture]]
 
 ### Application tier
 
-The application tier consists of one or more processes, running on one or more server machines. The processes are classified by node, instance, and replica, as explained below:
+The application tier consists of one or more processes, running on one or more server machines. The processes are classified by _node_, _instance_, and _replica_, as explained below:
 
  - **Node** is a type of server process. It is characterized by set of loaded modules and features, as well as node-specific configuration settings. An application always consists of one or more nodes.
  - **Instance** is a specialization of node. While sharing same set of modules and features, different instances of the same node may target different partitions of data, or be integrated with different external systems, or just balance the load. Instances can also override configuration settings, which they inherit from their node. A node always has one or more instances.
@@ -33,9 +29,9 @@ The figure below demonstrates an application, which consists of 3 nodes A, B, an
   - node B has 1 instance with 3 replicas
   - node C has a single instance with a single replica
 
-[[https://github.com/felix-b/nwheels/blob/v1/Docs/Images/nwheels-architecture-server-side-processes.png|alt=Application tier components]]
+[[https://github.com/felix-b/nwheels/blob/master/Docs/Images/nwheels-architecture-server-side-processes.png|alt=Processes in application tier]]
 
-## Client Side
+### Client tier
 
 Client side consists of one or more apps defined in UIDL. It can be implemented in a variety of user interaction platforms. For example, it can be a web browser, a native mobile app, or a desktop GUI app. It can also be a server-side component, like with an IVR app. 
 
