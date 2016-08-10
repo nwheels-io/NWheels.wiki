@@ -1,4 +1,5 @@
 ## Background
+* [[Introduction]]
 * [[Motivation and goals]]
 * [[High-level architecture]]
 
