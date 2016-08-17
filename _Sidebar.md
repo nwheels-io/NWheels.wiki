@@ -11,11 +11,12 @@
 * [[Scalability and resilience]]
 * [[Containerization and deployment]]
 * [[Monitoring and analysis]]
+* [[Caching, local and distributed]]
 * [[Event-driven processing and reliability]]
 * [[Communication endpoints]]
 * [[Unobtrusive customization]]
 * [[Layered configuration]]
-* [[Serverless applications]]
+* [[Common architectural approaches]]
 
 ## Feature Explorer
 ### Platform
@@ -160,3 +161,5 @@
    * [[Introduction/tutorials for users]]
    * [[Advanced techniques for users]]
    * [[In-depth internals for contributors]]
+1. Tools
+   * [[Code analyzers and assistants]]
