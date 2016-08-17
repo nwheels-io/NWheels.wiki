@@ -15,8 +15,9 @@
 * [[Event-driven processing and reliability]]
 * [[Communication endpoints]]
 * [[Unobtrusive customization]]
-* [[Layered configuration]]
-* [[Common architectural approaches]]
+* [[Internationalization]]
+* [[N-dimensional configuration]]
+* [[Support of common architectural patterns]]
 
 ## Feature Explorer
 ### Platform
@@ -146,7 +147,11 @@
    * [[File formats]]
    * [[Service gateways]]
 
-### Developer Resources
+### Developer Tools & Resources
+1. Developer Tools
+   * [[Command-line interface]]
+   * [[DevOps console]]
+   * [[Code analyzers]]
 1. **nwheels.org** powered by NWheels
    * [[Landing page and introduction]]
    * [[Membership registration]]
@@ -158,8 +163,6 @@
    * [[codeproject.com]]
    * [[.NET Foundation]]
 1. Books and videos
-   * [[Introduction/tutorials for users]]
-   * [[Advanced techniques for users]]
+   * [[Introduction/tutorials for consumers]]
+   * [[Advanced techniques for consumers]]
    * [[In-depth internals for contributors]]
-1. Tools
-   * [[Code analyzers and assistants]]
