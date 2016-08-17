@@ -5,15 +5,17 @@
 ## Architecture
 * [[Overview|high-level-architecture]]
 * [[Application structure]]
+* [[User interface]]
+* [[Testability]]
+* [[Authorization and access control]]
 * [[Scalability and resilience]]
-* [[Domain-driven design]]
-* [[User interface model]]
+* [[Containerization and deployment]]
+* [[Monitoring and analysis]]
+* [[Event-driven processing and reliability]]
+* [[Communication endpoints]]
 * [[Unobtrusive customization]]
 * [[Layered configuration]]
-* [[Event-driven processing]]
-* [[CQRS support]]
-* [[Event sourcing support]]
-* [[Serverless apps support]]
+* [[Serverless applications]]
 
 ## Feature Explorer
 ### Platform
