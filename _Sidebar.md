@@ -1,7 +1,19 @@
 ## Background
 * [[Introduction]]
 * [[Motivation and goals]]
-* [[High-level architecture]]
+
+## Architecture
+* [[Overview|high-level-architecture]]
+* [[Application structure]]
+* [[Scalability and resilience]]
+* [[Domain-driven design]]
+* [[User interface model]]
+* [[Unobtrusive customization]]
+* [[Layered configuration]]
+* [[Event-driven processing]]
+* [[CQRS support]]
+* [[Event sourcing support]]
+* [[Serverless apps support]]
 
 ## Feature Explorer
 ### Platform
