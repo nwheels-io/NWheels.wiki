@@ -157,6 +157,7 @@
    * [[Membership registration]]
    * [[Playground]]
    * [[Documentation]]
+   * [[Marketplace]]
    * [[Open project - contributors area]]
 1. Popular communities
    * [[stackoverflow.com]]
