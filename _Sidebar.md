@@ -37,10 +37,11 @@
    * [[Messaging]]
    * [[Caching]]
    * [[Localization]]
-1. Scalability & Reliability Foundation
+1. Scalability & Availability Foundation
+   * [[Overview|platform-scalability-overview]]
    * [[Deployment containers]]
    * [[Zero-configuration clusters]]
-   * [[Active/passive redundancy]]
+   * [[Active/passive failover]]
    * [[Replication and synchronization]]
    * [[Load balancing]]
    * [[Distributed cache]]
