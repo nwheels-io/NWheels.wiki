@@ -1,26 +1,36 @@
-## Welcome to NWheels Wiki!
+Welcome to NWheels Wiki!
+====
 
-Here we do our best to gather comprehensive information for users and contributors. 
+Here we do our best to gather comprehensive information for consumers and contributors. 
 
-**Please use the sidebar on the right**, it covers everything available.
+## Please use sidebar on the right
 
-## Backround
+It covers everything available.
 
-Here we explain the main idea behind the project
+## Where to start
 
-[[Motivation and goals]]
+#### Background, motivation, and goals
 
-## Status
+[[Metaphor and Vision|background-metaphor-and-vision]], [[Why productivity platform|background-why-productivity-platform]], [[Optimization opportunities|background-optimization-opportunities]]
 
+#### Architecture and examples
 
+[[Application structure|architecture-application-structure]]
 
-## Feature Explorer
+#### Features and documentation
 
+Please find it in the **Feature Explorer** section in the sidebar.  
 
+## Current Status
 
-It's organized as follows:
+Milestone **Boda** is in progress, started on 1 Sep 2016.
 
-- The Background section explains the idea, the goals, and the high level structure of the framework.
-- The 
-- The Feature Explorer section focuses in detail on each and every feature.
+## Contributors
+
+* [[Introduction|contributors-introduction]]
+* [[Development process|contributors-development-process]]
+* [[Roadmap|contributors-roadmap]]
+* [[Setting up environment|contributors-setting-up-environment]]
+* [[Coding conventions|contributors-coding-conventions]]
+* [[Reading list|contributors-reading-list]]
 
