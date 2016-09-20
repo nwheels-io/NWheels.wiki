@@ -4,6 +4,7 @@
 * [[Optimization opportunities|background-optimization-opportunities]]
 
 ## Architecture
+* [[Doing one thing well|architecture-doing-one-thing-well]]
 * [[Application structure|architecture-application-structure]]
 * [[User interface|architecture-user-interface]]
 * [[Testability|architecture-testability]]
@@ -120,7 +121,7 @@
    * [[Forex|Forex]]
    * [[Gaming|Gaming]]
 
-### Technology Stack
+### Technology Stacks
 1. Database
    * [[Relational|Relational]]
    * [[No-SQL|No-SQL]]
@@ -153,11 +154,14 @@
    * [[Command-line interface|Command-line interface]]
    * [[DevOps console|DevOps console]]
    * [[Code analyzers|Code analyzers]]
+   * [[Visual application designer|Visual application designer]]
+   * [[Miscellaneous extensions|Miscellaneous extensions]]
 1. **nwheels.org** powered by NWheels
    * [[Landing page and introduction|Landing page and introduction]]
    * [[Membership registration|Membership registration]]
    * [[Playground|Playground]]
    * [[Documentation|Documentation]]
+   * [[Error explanation pages|Error explanation pages]]
    * [[Marketplace|Marketplace]]
    * [[Open project - contributors area|Open project - contributors area]]
 1. Popular communities
