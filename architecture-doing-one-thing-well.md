@@ -23,7 +23,7 @@ This approach complies with the [DRY (Don't Repeat Yourself)](https://en.wikiped
 
 In order to collaborate, the pieces need to share a common framework. The goal of a framework is provide developers with a clean, consistent, and easy-to-grasp programming model.  
 
-NWheels is not one monolith framework. Out of the box, it provides multiple layered frameworks, each solving a different kind of problem. The set of frameworks is not limited to those supplied out of the box: more frameworks can be developed. 
+NWheels is not one monolith framework. Out of the box, it provides multiple layered frameworks, each solving a different kind of problem. The set of frameworks is not limited to those supplied out of the box: new frameworks can be developed. 
 
 Frameworks are just another composite kind of pieces. For this reason, everything said in _Composition and simplicity_ applies to frameworks, too. 
 
@@ -31,19 +31,23 @@ Each framework focuses on one problem. On one side, it provides API, through whi
 
 Below is the list of frameworks that are provided out of the box, in the top-down order:
 
-- **Application Framework layer**: DDD ([domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)); Workflow; UIDL (user interface description language).
+- **Application Framework layer**: DDD ([domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)); Workflow; UIDL (user interface definition language).
 - **Platform layer**: Scalability & Availability; Authorization; Sessions; Endpoints; Messaging; Caching; Localization.
 - **Kernel layer**: Process lifecycle; Dependency injection; Meta-type system; Late compilation; Diagnostics; Configuration; Aspectization.    
 
 ## Separation of mechanism and policy
 
-Multiple frameworks approach complies with the [Separation of Mechanism and Policy](https://en.wikipedia.org/wiki/Separation_of_mechanism_and_policy) principle, applied as general question of good object abstraction. When an upper-layer framework depends on a lower-layer framework, the lower-layer framework is a mechanism, and the upper-layer framework is a policy. 
+Multiple frameworks approach complies with the [Separation of Mechanism and Policy](https://en.wikipedia.org/wiki/Separation_of_mechanism_and_policy) principle. When an upper-layer framework depends on a lower-layer framework, the lower-layer framework is a mechanism, and the upper-layer framework is a policy. 
 
 NWheels does not impose the one and the only policy on application developers. Instead, it provides a layered set of frameworks, where each framework is a potential branching point for a different set of policy frameworks applied on top, or a starting point for completely new frameworks.
 
-Example:
-
-- Aspectization framework is a mechanism for plugging pieces of logic that handle cross-cutting concerns, into every execution path of the application. The out-of-the-box Authorization framework applies claims-based access control policy on top of Aspectization mechanism. If claims-based approach doesn't fit a specific application, a different framework can serve an access control policy - but the Aspectization mechanism is fully reused. 
+> #### Example of mechanism and policy separation 
+>
+> Aspectization framework is a mechanism for plugging pieces of logic that handle cross-cutting concerns, into every execution path of the application. The out-of-the-box Authorization framework applies policy of claims-based access control specification, on top of the Aspectization mechanism. 
+>
+> In a case claims-based approach doesn't fit a specific application, a different framework can be used for specifying access control rules - but the Aspectization mechanism will be fully reused for invocation of access validation logic. 
+>
+> If claims-based authorization was hard coded into Aspectization framework, the entire aspectization mechanism would have to be replaced, leading to violation of the [DRY principle](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).  
 
 Even though circumstances in which replacing a framework would make sense should be rare, following the [Separation of Mechanism and Policy](https://en.wikipedia.org/wiki/Separation_of_mechanism_and_policy) principle is in itself beneficial to the architecture, because it: 
 
@@ -54,17 +58,8 @@ Even though circumstances in which replacing a framework would make sense should
 
 While frameworks define programming models for upstream frameworks and application developers, they often require an underlying technology stack in order to fulfil their responsibilities. Following the terminology of [Hexagonal Architecture](http://alistair.cockburn.us/Hexagonal+architecture), frameworks have ports, and those ports require adapters to concrete technologies to be attached. 
 
-Some frameworks have no dependencies on additional technologies, like the Meta-Type System framework, which fulfils its responsibilities entirely in its code. Other frameworks  do have, such as DDD framework, which depends on data persistence (ORM/ODM) libraries, and further on database client libraries.
+Some frameworks have no dependencies on any technologies, like the Meta-Type System framework, which fulfils its responsibilities entirely in its code. Other frameworks do have dependencies, such as DDD framework, which depends on a data persistence (ORM/ODM) technology.
 
-Technology adapters are captured in _pluggable NWheels modules_ (the concept of modules is discussed in [[Application structure|architecture-application-structure]] topic). Adapters are transparently attached to ports through dependency injection.
+It is imperative that frameworks are abstracted from concrete technology adapters. This is done by a framework defining an API for a port, and technology adapters implementing that API.
 
-
-
-
-
-
-
-
-
-
-      
+Technology adapters are captured in _pluggable NWheels modules_ (the concept of modules is discussed in [[Application structure|architecture-application-structure]] topic). Adapters are attached to ports through dependency injection.
