@@ -6,7 +6,7 @@ NWheels takes this as an opportunity to cut project costs and timeframes. It sup
 
 ## Focus on coding
 
-NWheels lets you focus on coding. You code conceptual models of domains and user interfaces, the domain logic, and all kinds of tests. Programming model exposed by NWheels naturally steers you into writing concise and expressive code. Then, in no time, and at any time, all of the surrounding machinery is up and running, with derivative and repetitive parts (which you didn't have to code) rolled out and late-compiled on the fly against a concrete technology stack that you picked. 
+NWheels lets you focus on coding. You code conceptual models of domains and user interfaces, the domain logic, and all kinds of tests. Programming model exposed by NWheels naturally steers you into writing concise and expressive code. Then, in no time, and at any time, all of the surrounding machinery is up and running, with derivative and repetitive parts (which you didn't have to code) generated and late-compiled on the fly against a concrete technology stack that you picked. 
 
 ## Save time
 
@@ -18,7 +18,7 @@ The short code-and-see-it-running cycles allow for immediate and repetitive fiel
 
 ## Vendor lock-in
 
-The core part of NWheels is its execution platform for server-side components. Among other capabilities, the platform includes features typically offered as part of cloud vendors PaaS, such as runtime metrics collection, API backends, and message buses, to name just a few. That is to say, in hybrid and cloud deployments NWheels takes on a role of PaaS, and lets you use IaaS-level hosting plans instead. Such tactics steer you clear of vendor lock-in, and cut the PaaS component off your hosting costs. 
+The core part of NWheels is its execution platform for server-side components. Among other capabilities, the platform includes features typically offered as part of cloud vendors PaaS, such as runtime metrics collection, API backends, and message buses, to name just a few. That is to say, in hybrid and cloud deployments NWheels takes on a role of PaaS, and lets you use IaaS-level hosting plans instead. Such tactics steer you clear of vendor lock-in, cut the PaaS component off your hosting costs, and make cross-vendor failover possible. 
 
 ## Domain model
 

@@ -1,3 +1,5 @@
+<font color="maroon">NOTE: This page is still being written</font>
+
 Optimization Opportunities
 ====
 
@@ -20,19 +22,21 @@ Optimization Opportunities
 
  - Application vendors and start-ups cannot afford home-grown productivity platform. They have to focus on delivering business value, or they risk running out of budget and time.
 
- - Projects that proceed without a productivity platform, get into trouble later, as the system grows in size and complexity, the stakeholders' expectations grow even more, and lots of real users demand availability and reliability of operations. Such situation is usually handled in one of two ways (each one demanding additional investments):
+ - Projects that proceed without a productivity platform, get into trouble later, as the system grows in size and complexity, the stakeholders' expectations grow even more, and lots of real users demand availability and reliability of operations. Such situation is usually handled in one of two ways (each one demanding great deal of additional investments):
    - re-engineering of the initial solution
    - expanding teams until there are enough people onboard to cope with ongoing issues.
 
  - It is a deadlock situation, in which:
    - on one hand, for teams to sustain low costs and a high pace, applications must be based on a productivity platform.
    - on the other hand, application vendors and start-ups cannot afford (and should not attempt) development of their own productivity platform. 
-     - Improvised infrastructure layers that projects re-invent on their own, within very limiting constraints, don't do best in boosting team productivity and creating reliable operations. Sometimes they even compromise project success.
+     - Improvised infrastructure layers that projects re-invent on their own, within very limiting constraints, don't do best in boosting team productivity and creating reliable operations, which can compromise project success.
    - thus, an off-the-shelf (preferably free and open sourced) productivity platform must exist, which teams can use in their projects right from the start. But such platform does not exist, at the moment of writing.
 
- - With the absence of productivity platform, significant amounts of resources are invested in repetitive and mechanical tasks, resulting in high budgets, low stability, and long timeframes.
+ - With the absence of productivity platform, significant amounts of resources are invested in re-invention of wheels, as well as repetitive and mechanical tasks, resulting in high budgets, low stability, and long timeframes.
 
  - Reaction to changes in requirements is slow, because projects drag the ballast of derivative mechanical tasks, which need to be re-done as part of change.
+
+ - Initial prototyping is far from instantaneous; it often takes considerable amount of time, before the business can try a prototype and give feedback. The later misconceptions are identified, the more rework is there to do. 
 
  - Beyond initial prototyping, it is often impossible to play with alternative domain models in order to discover one that fits best: the cost of exchanging one model for another is prohibitive, for reasons already mentioned.
 
@@ -50,16 +54,17 @@ If an infrastructural ecosystem exists, which:
  - Supports creation of free-style stunning user interface themes, native to their presentation platforms
  - Deploys ready-to-use ALM/DevOps toolchain based on best known practices
  - Is easily adaptable to requirements of a specific project
- - Is built and maintained by open source community, which means that:
-   - More talents are involved
-   - Quality is not exchanged for marketing targets
+ - Is built and maintained by an active and large open source community, which means that:
+   - Many talents are involved
+   - The code is massively reviewed and tested
+   - Quality is not exchanged for marketing targets and deadlines
    - Development is driven by feedback and contribution
 
 then:
 
- - Significant amounts of work will be saved; resources and timeframes required by projects will decrease dramatically
+ - Significant amounts of work will be saved; resources and timeframes required by projects will drop dramatically
  - The technical risks of the projects will decrease
  - The deadlock situation of missing off-the-shelf framework will be resolved. Projects will be able to work both fast and right starting at day one.
  - Reaction to changes will be quicker and easier.
- - Prototyping will be almost instantaneous; experimentation with alternative models will require dramatically less rework. 
+ - Prototyping will be almost instantaneous; experimentation with alternative models will require dramatically less work. 
  - The collective expertise of enterprise application development will begin to gather in one place in the form of shared code and reusable modules.

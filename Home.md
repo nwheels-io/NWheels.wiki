@@ -9,17 +9,22 @@ It covers everything available.
 
 ## Where to start
 
-#### Background, motivation, and goals
+#### Background, motivation, goals
 
-[[Metaphor and Vision|background-metaphor-and-vision]], [[Why productivity platform|background-why-productivity-platform]], [[Optimization opportunities|background-optimization-opportunities]]
+[[Metaphor and Vision|background-metaphor-and-vision]], 
+[[Why productivity platform|background-why-productivity-platform]], 
+[[Optimization opportunities|background-optimization-opportunities]]
 
-#### Architecture and examples
+#### Architecture
 
-[[Application structure|architecture-application-structure]]
+[[Doing one thing well|architecture-doing-one-thing-well]], 
+[[N-tier view|architecture-n-tier-view]],
+[[Micro-service anatomy|architecture-application-structure]],
+[[User interface|architecture-user-interface]]
 
 #### Features and documentation
 
-Please find it in the **Feature Explorer** section in the sidebar.  
+Please look in the **Feature Explorer** section in the sidebar.  
 
 ## Current Status
 

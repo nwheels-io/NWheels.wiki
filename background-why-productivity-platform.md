@@ -1,3 +1,5 @@
+<font color="maroon">NOTE: This page is still being written</font>
+
 Why productivity platform?
 ====
 

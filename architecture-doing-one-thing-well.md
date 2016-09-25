@@ -1,3 +1,7 @@
+<font color="maroon">NOTE: This page is still being written</font>
+
+<font color="red">DISCLAIMER: This documentation refers to NWheels milestone Boda, which is currently in early stages of development. Some or all of the features mentioned here may not yet exist, or be unstable.</font>
+
 Doing one thing well
 ====
 
@@ -47,7 +51,7 @@ NWheels does not impose the one and the only policy on application developers. I
 >
 > In a case claims-based approach doesn't fit a specific application, a different framework can be used for specifying access control rules - but the Aspectization mechanism will be fully reused for invocation of access validation logic. 
 >
-> If claims-based authorization was hard coded into Aspectization framework, the entire aspectization mechanism would have to be replaced, leading to violation of the [DRY principle](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).  
+> If claims-based authorization was hard-coded into Aspectization framework, the entire aspectization mechanism would have to be replaced, leading to violation of the [DRY principle](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).  
 
 Even though circumstances in which replacing a framework would make sense should be rare, following the [Separation of Mechanism and Policy](https://en.wikipedia.org/wiki/Separation_of_mechanism_and_policy) principle is in itself beneficial to the architecture, because it: 
 

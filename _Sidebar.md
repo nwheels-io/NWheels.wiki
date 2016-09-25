@@ -2,10 +2,12 @@
 * [[Metaphor and vision|background-metaphor-and-vision]]
 * [[Why productivity platform|background-why-productivity-platform]]
 * [[Optimization opportunities|background-optimization-opportunities]]
+* [[Roadmap|background-roadmap]]
 
 ## Architecture
 * [[Doing one thing well|architecture-doing-one-thing-well]]
-* [[Application structure|architecture-application-structure]]
+* [[N-tier view|architecture-n-tier-view]]
+* [[Micro-service anatomy|architecture-application-structure]]
 * [[User interface|architecture-user-interface]]
 * [[Testability|architecture-testability]]
 * [[Authorization and access control|architecture-authorization-and-access-control]]
@@ -23,7 +25,7 @@
 ## Feature Explorer
 ### Platform
 1. Kernel
-   * [[Application composition|feature-explorer-kernel-application-composition|Application composition|feature-explorer-kernel-application-composition]]
+   * [[Application composition|feature-explorer-kernel-application-composition]]
    * [[Meta-type system|Meta-type system]]
    * [[Late compilation|Late compilation]]
    * [[N-dimensional configuration|N-dimensional configuration]]
