@@ -23,8 +23,8 @@
 * [[Support of common architectural patterns|architecture-support-of-common-architectural-patterns]]
 
 ## Feature Explorer
-### Platform
-1. Kernel
+### Platform Frameworks
+1. Kernel Layer
    * [[Application composition|feature-explorer-kernel-application-composition]]
    * [[Meta-type system|Meta-type system]]
    * [[Late compilation|Late compilation]]
@@ -33,14 +33,14 @@
    * [[Aspects|Aspects]]
    * [[Diagnostics|Diagnostics]]
    * [[Common helpers|Common helpers]]
-1. Core Services
+1. Platform Layer
    * [[Authorization|Authorization]]
    * [[Sessions|Sessions]]
    * [[Endpoints|Endpoints]]
    * [[Messaging|Messaging]]
    * [[Caching|Caching]]
    * [[Localization|Localization]]
-1. Scalability & Availability Foundation
+1. Scalability & Availability Layer
    * [[Overview|platform-scalability-overview|Overview|platform-scalability-overview]]
    * [[Deployment containers|Deployment containers]]
    * [[Zero-configuration clusters|Zero-configuration clusters]]
@@ -51,7 +51,7 @@
    * [[In-memory data grid|In-memory data grid]]
 
 ### Application Frameworks
-1. Domain Model
+1. Domain-Driven Design 
    * [[Bounded context|Bounded context]]
    * [[Entity|Entity]]
    * [[Value object|Value object]]
@@ -67,7 +67,7 @@
    * [[Event sourcing|Event sourcing]]
    * [[Application facade|Application facade]]
    * [[Extensibility|Extensibility]]
-1. Processing Model
+1. Processing Workflows
    * [[Unit of work|Unit of work]]
    * [[Queues|Queues]]
    * [[Workflows|Workflows]]
@@ -77,7 +77,7 @@
    * [[Command/event|Command/event]]
    * [[Async/await|Async/await]]
    * [[Extensibility|Extensibility]]
-1. User Interface Model
+1. User Interface
    * [[UIDL concept|UIDL concept]]
    * [[UIDL components|UIDL components]]
    * [[UIDL behaviors|UIDL behaviors]]

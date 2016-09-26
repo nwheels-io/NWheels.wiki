@@ -21,12 +21,15 @@ Sandbox achieves such partitioning by holding a private reference to a dedicated
 
 A **module** represents a pluggable, logically complete piece of functionality, an infrastructural or a business capability, or a set of closely related capabilities. A module is usually a class library, or a set of class libraries (though it is also possible for one class library to contain multiple modules).
 
-The modules are plugged in by contributing one or more of their components to the sandbox DI container. This is done by including a module loader class, which  implements ```IModuleLoader``` interface. The simplest way to do that is inherit ```AutoModuleLoader```:   
+The modules are plugged in by contributing one or more of their components to the sandbox DI container. This is done by including a module loader class, which  implements `IModuleLoader` interface. The simplest way to do that is inherit `AutoModuleLoader`:   
 
+```csharp
     public class MyModuleLoader : AutoModuleLoader 
     { 
-        // nothing to do here; contributed components will be discovered automatically
+        // nothing to do here
+        // contributed components will be discovered automatically
     }
+```    
 
 If more control is required, one can inherit the ```ModuleLoader``` class instead. Directly implementing ```IModuleLoader``` is not recommended, because base classes shield you from addition of new members to the interfaces.
 
