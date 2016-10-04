@@ -1,4 +1,4 @@
-<font color="maroon">NOTE: This page is still being written</font>
+<font color="maroon">_NOTE: This page is still being written_</font>
 
 Roadmap
 ====

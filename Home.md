@@ -12,15 +12,14 @@ It covers everything available.
 #### Background, motivation, goals
 
 [[Metaphor and Vision|background-metaphor-and-vision]], 
-[[Why productivity platform|background-why-productivity-platform]], 
-[[Optimization opportunities|background-optimization-opportunities]]
+[[Optimization opportunities|background-optimization-opportunities]], 
+[[Roadmap|background-roadmap]]
 
 #### Architecture
 
-[[Doing one thing well|architecture-doing-one-thing-well]], 
-[[N-tier view|architecture-n-tier-view]],
-[[Micro-service anatomy|architecture-application-structure]],
-[[User interface|architecture-user-interface]]
+[[Doing one thing well|architecture-doing-one-thing-well]],  
+[[High-level overview|architecture-high-level-overview]], 
+[[Micro-service anatomy|architecture-application-structure]]
 
 #### Features and documentation
 

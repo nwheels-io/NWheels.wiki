@@ -1,13 +1,13 @@
-<font color="maroon">NOTE: This page is still being written</font>
+<font color="maroon">_NOTE: This page is still being written_</font>
 
-<font color="red">DISCLAIMER: This documentation refers to milestone Boda, which is currently in early stages of development. Some or all of the features mentioned here may not yet exist, or be unstable.</font>
+<font color="red">_DISCLAIMER: This documentation refers to milestone Boda, which is currently in early stages of development. Some or all of the features mentioned here may not yet exist, or be unstable._</font>
 
 N-tier architecture view 
 ====
 
 [[https://github.com/felix-b/NWheels/wiki/images/architecture/3tier.png|alt=N-tier architecture]]
 
-In general, the architecture of NWheels-based applications can be viewed as a traditional N-tier architecture:
+In general, NWheels-based applications follow the N-tier architecture:
 
 - Databases (data tier)
 - Microservices (business tier)
@@ -34,7 +34,7 @@ For many good architectural reasons, it is best that the only clients of the dat
 - consumption and publishing of events
 - availability of communication endpoints and backend APIs.
 
-An application (more precisely, its business tier) comprises one or more microservices. Since microservices usually relate to business capabilities of the application, the exact set of microservices is an application-specific decision. It is possible to have a monolith business tier, which is a special case of having only one microservice.
+An application (more precisely, its business tier) comprises one or more microservices. Since microservices usually relate to business capabilities, the exact set of microservices is an application-specific decision. It is possible to have a monolith business tier, which is a special case of having only one microservice.
 
 Microservices can run in two modes:
 
@@ -78,3 +78,7 @@ Backend APIs for UIDL apps are provided automatically, with no application-speci
 The protocols of UIDL app endpoints may vary dedending on the deployment. Most often, the endpoints will use REST-style protocol over HTTP for most of the operations. In the cases real-time updates are required on the client-side, an additional Web Sockets endpoint will be automatically provided. The exact set of messages exchanged under the protocols may vary depending on the choice of application framework and the concrete application models.  
 
 A special case of microservices embedded inside a fat client app, is supported for PC desktop presentation platforms. In a fat client, all or some of microservices reside together, embedded in-process with the UI engine. Communication with backend APIs of embedded microservices is translated into in-memory object invocations. The databases can reside locally with the fat client deployment, or be accessed remotely. Such architecture may make sense for peer-to-peer applications.
+
+## Why user interaction engines
+
+The impact of user interface implementation on outcome of enterprise application projects is often underestimated. Yes, UI makes no sense if the business logic is not working, but it is also true the other way around. Bad UI can overcome competitive advantages gained from capabilities of the business tier. If back office users have no choice but to work with whatever software their organization decides to purchase, this is not the same with the end users, which may be turned off by bad user experience.

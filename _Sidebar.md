@@ -1,14 +1,12 @@
 ## Background
 * [[Metaphor and vision|background-metaphor-and-vision]]
-* [[Why productivity platform|background-why-productivity-platform]]
 * [[Optimization opportunities|background-optimization-opportunities]]
 * [[Roadmap|background-roadmap]]
 
 ## Architecture
 * [[Doing one thing well|architecture-doing-one-thing-well]]
-* [[N-tier view|architecture-n-tier-view]]
-* [[Micro-service anatomy|architecture-application-structure]]
-* [[User interface|architecture-user-interface]]
+* [[High-level overview|architecture-high-level-overview]]
+* [[Microservice anatomy|architecture-microservice-anatomy]]
 * [[Testability|architecture-testability]]
 * [[Authorization and access control|architecture-authorization-and-access-control]]
 * [[Scalability and availability|architecture-scalability-and-availability]]
