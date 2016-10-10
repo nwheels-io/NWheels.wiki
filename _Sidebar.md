@@ -1,5 +1,5 @@
 ## Background
-* [[Metaphor and vision|background-metaphor-and-vision]]
+* [[Vision, metaphor, ecosystem|background-vision-metaphor-ecosystem]]
 * [[Optimization opportunities|background-optimization-opportunities]]
 * [[Roadmap|background-roadmap]]
 

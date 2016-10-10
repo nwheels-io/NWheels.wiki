@@ -67,9 +67,9 @@ As we mentioned above, each client app belongs to one of the microservices. Does
 
 1. Bindings in a client app can relate to data and functions from other microservices as well. If an app is mainly related to capabilities of one microservice, and partially uses capabilities of other microservies, it makes sense to make that app part of microservice it mainly belongs to.
 
-1. If an app equally uses capabilities of multiple microservices, and doesn't clearly belong to any of them, it's OK to have a separate microservice for that app, or for all apps with no "home" microservice.
+1. If an app equally uses capabilities of multiple microservices, and doesn't clearly belong to any of them, it's OK to have a separate microservice responsible for UIDL spec of that app, or for all apps with no "home" microservice.
 
-1. Client app is not a monolith. As explained in [[User interface|architecture-user-interface]], UIDL spec is composed of UI parts. Instead of providing a complete app, a microservice can provide UI parts that represent its data and capabilities. Then a complete app, possibly provided by a client-apps-only microservice, can include UI parts from multiple capability-related microservices. This approach complies with _Composite UI_ pattern, and provides many benefits of loose coupling. 
+1. Client app is not a monolith. As explained in [[User interface|architecture-user-interface]], UIDL spec is composed of UI parts. Instead of providing a complete app, a microservice can provide UI parts that represent its data and capabilities. Then a complete app, possibly provided by a UIDL-spec-only microservice, can include UI parts from multiple capability-related microservices. This approach complies with _Composite UI_ pattern, and provides many benefits of loose coupling. 
 
 ## Backend APIs  
 
@@ -146,6 +146,10 @@ Thus if a daemon process dies, another process starts (probably on a different s
 - **Replicas**: each microservice instance in daemon mode runs in one or more replicas. Multiple replicas of one microservice instance form an active/passive failover cluster. One replica is active, and the rest are passive. During normal operation, changes to in-memory state performed by the active replica, are replicated through network communication channels to passive replicas. In this way, passive replicas are ready to take over when the active replica fails, without loosing the in-memory state. 
 
 The above multi-replica redundancy is implemented by a pluggable distributed consensus algorithm, with Raft being the first candidate for implementation. 
+
+The figure below demonstrates three daemon microservices with different sets of instances and replicas:
+
+[[https://github.com/felix-b/NWheels/wiki/images/architecture/microservice-daemons.png|alt=Microservice daemons]]
 
 More details on high availability can be found in [TODO: provide link to Scalability & Availability framework]().
 

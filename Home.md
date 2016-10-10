@@ -9,17 +9,17 @@ It covers everything available.
 
 ## Where to start
 
-#### Background, motivation, goals
+#### Background
 
-[[Metaphor and Vision|background-metaphor-and-vision]], 
-[[Optimization opportunities|background-optimization-opportunities]], 
-[[Roadmap|background-roadmap]]
+- [[Vision, metaphor, ecosystem|background-vision-metaphor-ecosystem]] 
+- [[Optimization opportunities|background-optimization-opportunities]] 
+- [[Roadmap|background-roadmap]]
 
 #### Architecture
 
-[[Doing one thing well|architecture-doing-one-thing-well]],  
-[[High-level overview|architecture-high-level-overview]], 
-[[Micro-service anatomy|architecture-application-structure]]
+- [[Doing one thing well|architecture-doing-one-thing-well]]  
+- [[High-level overview|architecture-high-level-overview]] 
+- [[Micro-service anatomy|architecture-microservice-anatomy]]
 
 #### Features and documentation
 
@@ -29,7 +29,7 @@ Please look in the **Feature Explorer** section in the sidebar.
 
 Milestone **Boda** is in progress, started on 1 Sep 2016.
 
-## Contributors
+## Community
 
 * [[Introduction|contributors-introduction]]
 * [[Development process|contributors-development-process]]
