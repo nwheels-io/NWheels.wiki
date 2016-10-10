@@ -27,7 +27,9 @@ Please look in the **Feature Explorer** section in the sidebar.
 
 ## Current Status
 
-Milestone **Boda** is in progress, started on 1 Sep 2016.
+Milestone **Boda** is in progress, started on 1 Sep 2016. 
+
+See also: [[Roadmap|background-roadmap]].
 
 ## Community
 

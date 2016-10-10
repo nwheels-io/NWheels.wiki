@@ -29,19 +29,24 @@ A capsule has no knowledge of what functionality it is going to provide. The fun
 
 A **module** represents a pluggable, logically complete piece of functionality, an infrastructural or a business capability, or a set of closely related capabilities. A module is usually a class library, or a set of class libraries. 
 
-## Components
-
 The modules are plugged in by contributing one or more of their components to DI container of the capsule, as shown in the figure below:
 
 [[https://github.com/felix-b/NWheels/wiki/images/architecture/contributed-module-components.png|alt=Modules and contributed components]]
 
-Components are classes, but not every class is component - only those that represent a more-or-less significant unit of functionality, or a polymorphic strategy.
+Some of contributed components add up to functionality already plugged in, while the others override it. For this reason, the order in which modules are loaded is important. The pluggability of modules allows flexible separation of subsystems and customizations. For example, customer-specific, vertical-specific, or region-specific deployments can be achieved simply by tweaking the list of modules to load.   
+ 
+
+## Components
+
+Components are classes which encapsulate a more-or-less significant unit of functionality, or a polymorphic strategy.
 
 Conceptually, components can be classified as _policies_, _dependencies_, or a combination of both. While **dependencies** are just regular components, on which other components depend in order to fulfil their responsibilities, **policies** need to be explained in more detail.
 
 ### Policies
 
-A policy component is a class, which has _policy-mechanism relation_ with one or more frameworks, where frameworks are the mechanism. The combination of a policy component applied on top of a framework mechanism provides a working piece of functionality.
+A policy is a component, which has _policy-mechanism relation_ with one or more frameworks, where frameworks are the mechanism. The combination of a policy component applied on top of a framework mechanism provides a working piece of functionality. 
+
+Technically, one component can encapsulate multiple policies for multiple frameworks, and at the same time serve a dependency for other components. However, this ability should be applied carefully, with the [_single responsibility principle_](https://en.wikipedia.org/wiki/Single_responsibility_principle) in mind.  
 
 #### Conventions
 
@@ -118,3 +123,19 @@ Each service is applied one of three lookup styles, which determine _lookup_ and
 - **Pipeline** lookup: a collection is returned, containing all of the components registered for the service, according to the ordering requests (e.g. being the first or the last one) applied to component registrations.
 
 More details on the lookup styles and override behaviors can be found in [[Application composition|feature-explorer-kernel-application-composition]].
+
+## Purpose groups of modules
+
+Technically, the capsule just loads modules from the list, and all modules are treated the same. However, different modules have different purposes, and it is beneficial to distinguish different groups of modules and define their load order accordingly.
+
+Next sections explain each of module groups and their purposes, in the bottom-up order.
+
+Module group | Naming scheme | Purpose
+--- | --- | ---
+**Kernel/Platform facilities** | ```NWheels.Kernel.*```, ```NWheels.Platform.*```| These modules contribute crucial pieces of low-level infrastructural functionality from the _Kernel_ and _Platform_ layers. They include such features as _daemon lifecycle_, _meta-type system_, and _scalability & availability_.
+**Technology stack** | ```NWheels.Stacks.<area>.<technology>```|These modules are adapters of technology-independent ports to concrete technologies, according to Hexagonal architecture. For example, a _data persistence_ port in _DDD_ framework can be adapted to work with _MongoDB_ database engine by a module named ```NWheels.Stacks.DB.Mongo```.
+**Application frameworks** | ```NWheels.Frameworks.*```|These modules contribute high-level application frameworks like _DDD_ and _UIDL_. Only frameworks used by upstream modules should be included.
+**Building block domains** | ```NWheels.Domains.*```|These modules contribute adaptable domain models and logic for common infrastructural and business domains like CRM, E-Commerce, DevOps, and many more. Building-block domains allow quickly incorporate ready implementations of entire areas into the application. Two infrastructural domains which are typically included in every application, are ```NWheels.Domains.Security``` and ```NWheels.Domains.DevOps```. 
+**Application modules** | ```<app>.**```|These are modules that contain application-specific functionality, adaptation of reused building block domains, and implementation of unique features. Multiple application modules may represent the core and the different subsystems of the application. For applications that support customized versions, this module group only contains the _white-label_ portion of the software.
+**Customization modules** | ```<app>.Customizations.**```, ```<app>.Integrations.**```|These modules specialize application functionality in different aspects, e.g. verticals, regions, customers, or integrations with different external service providers. This purpose group exhibits the most variability. Typically, customized deployments are obtained just by tweaking the list of customization modules. 
+
