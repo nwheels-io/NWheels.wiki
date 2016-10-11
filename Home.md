@@ -5,7 +5,7 @@ Here we do our best to gather comprehensive information for consumers and contri
 
 ## Please use sidebar on the right
 
-It covers everything available.
+- It covers everything available.
 
 ## Where to start
 
@@ -21,15 +21,18 @@ It covers everything available.
 - [[High-level overview|architecture-high-level-overview]] 
 - [[Micro-service anatomy|architecture-microservice-anatomy]]
 
+#### Demo
+
+- [[Milestone Afra demo application|afra-demo-application]]
+
 #### Features and documentation
 
-Please look in the **Feature Explorer** section in the sidebar.  
+- Please look in the **Feature Explorer** section in the sidebar.  
 
 ## Current Status
 
-Milestone **Boda** is in progress, started on 1 Sep 2016. 
-
-See also: [[Roadmap|background-roadmap]].
+- Milestone **Boda** is in progress, started on 1 Sep 2016. 
+- See also: [[Roadmap|background-roadmap]]
 
 ## Community
 

@@ -5,6 +5,8 @@ Roadmap
 
 **Milestone Afra** (version 0.9.5) will remain for our internal use only. We will support and enhance this version, as will be required by the applications we built on top of it. 
 
+- See [[demo application|afra-demo-application]]
+
 **Milestone Boda** is underway as of September 2016, starting with new greenfield codebase. This is the milestone aimed for general availability. The rest of this page refers to milestone Boda.
 
 ## Strategy

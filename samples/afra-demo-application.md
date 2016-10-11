@@ -1,16 +1,23 @@
+<font color="maroon">_NOTE: This page is still being written_</font>
+
+<font color="red">_DISCLAIMER: This documentation refers to milestone Boda, which is currently in early stages of development. Some or all of the features mentioned here may not yet exist, or be unstable._</font>
+
 Milestone Afra demo application
 ===
 
-This page demonstrates how much can be done with just a declaration of a simple domain model and a minimal UIDL spec - all together less than 300 lines of code.
+This page demonstrates how much can be done with just a declaration of a simple domain model, and a minimal UIDL spec - all together less than 300 lines of code.
+
+Code listings presented on this page are based on planned features of milestone Boda, while the screenshots are taken from a similar application built on NWheels milestone Afra, which can be found here: [https://github.com/felix-b/NWheels/tree/afra/Source/NWheels.Samples.MyMusicDB](https://github.com/felix-b/NWheels/tree/afra/Source/NWheels.Samples.MyMusicDB).
 
 The next sections contain:
 
-- Code of the domain model
-- Code of the UIDL spec
+- Code of the domain model (using the DDD framework)
+- Code of client app UIDL spec (using the UIDL framework)
+- Contents of the ```app.json``` file
 - Screenshots of the database
-- Screenshots of the UI app
+- Screenshots of a web UI app
 
-## Code of domain model
+## Code of domain model (using DDD framework)
 
 The following code is based on planned features of milestone Boda.
 
@@ -24,10 +31,10 @@ namespace MyMusicDB
     [DomainModel.BoundedContext]
     public class MusicDBContext
     {
-        protected virtual IEntityRepository<Genre> Genres { get; }
-        protected virtual IEntityRepository<Artist> Artists { get; }
-        protected virtual IEntityRepository<Album> Albums { get; }
-        protected virtual IEntityRepository<Track> Tracks { get; }
+        protected virtual EntityRepository<Genre> Genres { get; }
+        protected virtual EntityRepository<Artist> Artists { get; }
+        protected virtual EntityRepository<Album> Albums { get; }
+        protected virtual EntityRepository<Track> Tracks { get; }
     }
     
     //------------------------------------------------------------------------------------------------------------------
@@ -128,7 +135,6 @@ namespace MyMusicDB
         [DomainModel.Invariant.Required, DomainModel.Semantic.MultilineText]
         public virtual string Description { get; set; }
 
-        [DomainModel.CalculatedValue]
         public virtual string AlbumText 
         { 
             get 
@@ -143,22 +149,58 @@ namespace MyMusicDB
 
 ```
 
-## Code of UIDL spec
+## Code of clent app UIDL spec (using UIDL framework)
 
-The following code is based on planned features of milestone Boda.
+_TBD (check back soon)_
 
-_TBD_
+## Contents of app.json file
 
-## Screenshots of database
+_TBD (check back soon)_
 
-[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png)
+## Screenshots of database (MongoDB)
 
-## Screenshots of client app
+### Album document collection
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/10-db-album.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/10-db-album.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/10-db-album.png)
+
+### Artist document collection
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/11-db-artist.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/11-db-artist.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/11-db-artist.png)
+
+## Screenshots of a web client app
 
 ### Login screen
 
-[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png)
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png)
 
-### Login screen
+### Dashboard screen
 
-[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/01-login.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/01-login.png)
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/02-admin-dashboard.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/02-admin-dashboard.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/02-admin-dashboard.png)
+
+### Entity CRUD screen - grid
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/03-admin-crud-list.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/03-admin-crud-list.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/03-admin-crud-list.png)
+
+### Entity CRUD screen - form
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/04-admin-crud-form.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/04-admin-crud-form.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/04-admin-crud-form.png)
+
+### User account CRUD screen - grid
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/05-admin-user-list.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/05-admin-user-list.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/05-admin-user-list.png)
+
+### User account CRUD screen - form
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/06-admin-user-form.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/06-admin-user-form.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/06-admin-user-form.png)
+
+### System log screen - summary view
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/07-admin-log-summary.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/07-admin-log-summary.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/07-admin-log-summary.png)
+
+### System log screen - thread view
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/08-admin-log-thread.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/08-admin-log-thread.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/08-admin-log-thread.png)
+
+### System log screen - thread view with error
+
+[<img src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/09-admin-log-thread-error.png" data-canonical-src="https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/09-admin-log-thread-error.png" width="529" height="310" />](https://raw.githubusercontent.com/wiki/felix-b/NWheels/images/example-app/09-admin-log-thread-error.png)
