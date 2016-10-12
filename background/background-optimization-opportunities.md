@@ -6,11 +6,12 @@ Optimization Opportunities
 ## Observations
 
  - Commonality in the needs of enterprise application projects is significantly higher than variability.
- - Solutions to lots of common requirements are captured by well-established  patterns and architectural approaches.
+ - Solutions to lots of common requirements are captured by well-established patterns and architectural approaches.
  - The majority of implementation tasks are not unique, but rather repetitive, derivative, and mechanical.
  - Numerous infrastructural frameworks and libraries exist
  - Existing frameworks and libraries focus each on a specific layer or aspect, or cover only a subset of the overall architecture
  - Projects have to combine their own technology stack out of multiple libraries and frameworks.
+ - The variety of technologies used in projects requires staffing the teams with people that have proper up-to-date expertise in many different areas.
  - Certain architectures and services, such as in-memory data grid or runtime metric collection, are available as 3rd party products, or as part of  PaaS offered by cloud vendors.
  - Many projects attempt to capture recurring tasks and patterns into infrastructural frameworks of their own, each re-inventing the same wheels, as good as it is possible within the constraints of resources and time.
 
@@ -19,6 +20,12 @@ Optimization Opportunities
  - There is no single off-the-shelf framework that covers architecture and implementation of typical enterprise applications through all layers and tiers from A to Z, while also minimizing or eliminating efforts invested in non-unique tasks. Let's name such framework a **_productivity platform_**. 
 
  - Existing infrastructural frameworks and libraries focus each on a specific layer or aspect, or cover only a subset of the architecture. Projects are left to combine their own technology stack out of multiple libraries and frameworks, each pair of which may or may not play well together.
+
+ - The variety of technologies used in applications requires the team to be staffed with professionals that have proper expertise in many different areas. Such requirement causes number of problems:
+    - acquiring full-stack developers experienced with exactly the right set of technologies is hard 
+    - extending team with professionals in different technologies is expensive for both budget and timeframe - bear in mind that every additional team member doubles the coordination overhead
+    - letting existing team members learn new technologies, while attractive to the team (or maybe not), imposes expensive learning curve and technical risks arising from improper use of a newly learnt technology
+    - abandoning the use of a new technology for the above reasons, despite the fact that it is a perfect fit for the problem at hand, is bad, either.
 
  - Application vendors and start-ups cannot afford home-grown productivity platform. They have to focus on delivering business value, or they risk running out of budget and time.
 
@@ -50,6 +57,8 @@ If an infrastructural ecosystem exists, which:
  - Supplies runtime platform that executes the architecture
  - Provides high-productivity framework for implementation of reusable modules and unique features
  - Provides highly adaptive implementations of common requirements and ready models for common domains
+ - Allows right people do the right job, so that code dealing with concrete technology stacks is contributed by experts in the corresponding technologies 
+ - Minimizes developers' set of skills and areas of expertise required by the project
  - Minimizes or eliminates developers' efforts invested in non-unique tasks
  - Supports creation of free-style stunning user interface themes, native to their presentation platforms
  - Deploys ready-to-use ALM/DevOps toolchain based on best known practices

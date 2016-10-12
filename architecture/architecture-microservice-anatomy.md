@@ -5,11 +5,45 @@
 Microservice anatomy
 ====
 
+This page explains the internal design of microservices - that is, what's going on inside a microservice.
+
+## Technology abstraction
+
+An important goal of microservice internal design is _technology abstraction_. That is, letting application code be written with no regard to any concrete technology stack. Application code must be totally unaware of things like SQL, Entity Framework, NHibernate, MongoDB, EventStore, ASP.NET, WPF, WCF, MSMQ, Socket API, etc etc - you get the idea. 
+
+Technology abstraction provides valuable benefits. In addition to the ability of transparently switching to a different technology (e.g.  replacing a relational database with a No-SQL engine), which usually never happens, the more important benefits are:
+
+- **Reuse and DRY**. Business capabilities and use cases of the application are clearly decoupled from the interaction channels through which they are invoked. This allows seamlessly expose those capabilities through new interaction channels (e.g. UI vs. API), or reuse them in new workflows in the ways that were not initially anticipated.
+  - Without the above decoupling, for example, a use case that was initially programmed to be performed through user interface, usually cannot be easily exposed as an API for external systems, when such a requirement arrives later - often resulting in additional rework, or even worse, in code duplication. The latter also violates the [DRY principle](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself), accelerating the codebase towards [_Big Ball of Mud_](https://en.wikipedia.org/wiki/Big_ball_of_mud).
+
+- **Testability**. Application code can be easily driven by automated tests in isolation from databases, message queues, external services, and user interface. This enables writing unit and component tests, which otherwise would be tricky or impossible. Moreover, integration and system tests can exercise numerous use cases and scenarios while bypassing the user interface, which significantly simplifies creation and maintenance of such tests. The automated UI tests are still important, but once they don't need to cover the entire variety of internal use cases, they can be shrunk to a much smaller size.
+
+- **Expertise homogeneity**. It's about letting the right people do the right job. The details of using a concrete technology are encapsulated in an adapter module, which is authored by people in the community, who have proper expertise in that specific technology. For application developers, the effort of incorporating a new technology in the application is reduced to including the right module in a microservice. In this way, the application developers aren't required to be skilled in every technology actually used in the application; instead, they should be experts in using application frameworks like DDD and UIDL, which is one skill uniformly required for development of many different applications. 
+  - Traditionally, the variety of technologies used by an application requires having people on board with proper expertise in many different areas - which is a headache. Acquiring full-stack developers experienced with exactly the right set of technologies can be hard. Alternatively, extending team with professionals in different technologies can become very expensive, bearing in mind that every additional team member doubles the coordination overhead. Yet another way, is letting existing team members learn every new technology used in the project. While the latter can be very attractive to the team (or may be not), the learning curve is expensive, and technical risks of improperly using the newly learnt technology arise. Another bad thing is abandoning the use of a new technology for the above reasons, despite the fact that it is a perfect fit for the problem at hand.     
+
+## Hexagonal architecture
+
+In order to implement the technology abstraction requirement, microservices follow [_Hexagonal architecture_](http://alistair.cockburn.us/Hexagonal+architecture), as illustrated in the figure below.
+
+[[https://github.com/felix-b/NWheels/wiki/images/architecture/hexagonal.png|alt=Hexagonal architecture]]
+
+According to Hexagonal architecture, a microservice is structured as follows, in the top-down order:
+
+- **Application** and **building block domains** 
+  - depend only on _frameworks_
+  - unaware of any concrete technology.
+- **Frameworks** (the blue and the red pieces in the figure)
+  - upwards, provide programming models for the application and the building block domains
+  - downwards, depend on abstract _technology stack adapters_.
+- **Technology stack adapters** (the brown pieces in the figure)
+  - upwards, implement abstractions on which the frameworks depend
+  - downwards, interact with the concrete technology.
+
 ## Capsules
 
 _Capsules_ are the runnable units of microservices. 
 
-**Capsule** is a logical construct, which allows using unified terminology and common implementation of microservice hosts, regardless of their run mode (batch vs. daemon), deployment (server side vs. fat client), and process mapping (process dedicated to a single unit vs. process shared by multiple units). 
+A **capsule** is a logical construct, which allows using unified terminology and common implementation of microservice hosts, regardless of their run mode (batch vs. daemon), deployment (server side vs. fat client), and process mapping (process dedicated to a single unit vs. process shared by multiple units). 
 
 One capsule hosts one replica of one instance of one microservice. Instances of batch microservices are said to run each as a single replica, for the sake of common terminology.
 
@@ -27,7 +61,7 @@ On the figure below: a process shared by two microservice capsules.
 
 A capsule has no knowledge of what functionality it is going to provide. The functionality of a microservice is completely determined by the list of modules loaded into the capsule. It is also possible to have different list of modules for different instances of a microservice.  
 
-A **module** represents a pluggable, logically complete piece of functionality, an infrastructural or a business capability, or a set of closely related capabilities. A module is usually a class library, or a set of class libraries. 
+A **module** represents a pluggable, logically complete piece of functionality, an infrastructural framework or a business capability, or a set of closely related capabilities. A module is usually a class library, or a set of class libraries. 
 
 The modules are plugged in by contributing one or more of their components to DI container of the capsule, as shown in the figure below:
 
@@ -132,8 +166,8 @@ Next sections explain each of module groups and their purposes, in the bottom-up
 
 Module group | Naming scheme | Purpose
 --- | --- | ---
-**Kernel/Platform facilities** | ```NWheels.Kernel.*```, ```NWheels.Platform.*```| These modules contribute crucial pieces of low-level infrastructural functionality from the _Kernel_ and _Platform_ layers. They include such features as _daemon lifecycle_, _meta-type system_, and _scalability & availability_.
-**Technology stack** | ```NWheels.Stacks.<area>.<technology>```|These modules are adapters of technology-independent ports to concrete technologies, according to Hexagonal architecture. For example, a _data persistence_ port in _DDD_ framework can be adapted to work with _MongoDB_ database engine by a module named ```NWheels.Stacks.DB.Mongo```.
+**Kernel/Platform facilities** | ```NWheels.Kernel.*```, ```NWheels.Platform.*```| These modules contribute crucial pieces of low-level infrastructural functionality from the _Kernel_ and _Platform_ layers. They include such frameworks as _daemon lifecycle_, _meta-type system_, and _scalability & availability_.
+**Technology stack adapters** | ```NWheels.Stacks.<area>.<technology>```|These modules are adapters of technology-independent ports to concrete technologies, according to Hexagonal architecture. For example, a _data persistence_ port in _DDD_ framework can be adapted to work with _MongoDB_ database engine by a module named ```NWheels.Stacks.DB.Mongo```.
 **Application frameworks** | ```NWheels.Frameworks.*```|These modules contribute high-level application frameworks like _DDD_ and _UIDL_. Only frameworks used by upstream modules should be included.
 **Building block domains** | ```NWheels.Domains.*```|These modules contribute adaptable domain models and logic for common infrastructural and business domains like CRM, E-Commerce, DevOps, and many more. Building-block domains allow quickly incorporate ready implementations of entire areas into the application. Two infrastructural domains which are typically included in every application, are ```NWheels.Domains.Security``` and ```NWheels.Domains.DevOps```. 
 **Application modules** | ```<app>.**```|These are modules that contain application-specific functionality, adaptation of reused building block domains, and implementation of unique features. Multiple application modules may represent the core and the different subsystems of the application. For applications that support customized versions, this module group only contains the _white-label_ portion of the software.
