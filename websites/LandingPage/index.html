@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+	<title>NWheels - infrastructural software ecosystem</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="NWheels, revolutionary infrastructural software ecosystem for IoT and enterprise application development on .NET Core">
+	<meta name="author" content="Felix Berman">
+
+	<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+	<!-- Bootstrap CSS -->
+	<link rel="stylesheet" href="assets/bootstrap/4.0-alpha5/css/bootstrap.min.css" />
+
+	<!-- Font Awesome -->
+	<link rel="stylesheet" href="assets/font-awesome/4.6.3/css/font-awesome.min.css">
+
+	<style>
+		@media (max-width: 991px) {
+			nav div.container {
+				padding: 0;
+				margin: 0;
+			}
+			header div.container {
+				padding-top: 70px;
+			}
+		}
+		
+		@media (min-width: 992px) {
+			/*
+			#navbarResponsive > *:not(: first-child) {
+				margin-left: 15px;
+			}
+            */
+			header div.container {
+				padding-top: 50px;
+				padding-bottom: 0;
+			}
+			.navbar-brand {
+				padding-top: 0;
+				padding-bottom: 0;
+				font-size: 1.5rem;
+			}
+            #pJumboDescription {
+                margin-left: 100px;
+                margin-right: 100px;                
+            }
+		}
+
+		@media (min-width: 1201px) {
+            #pJumboDescription {
+                margin-left: 200px;
+                margin-right: 200px;                
+            }
+        }
+		
+		@media (max-width: 1399px) {
+			#divGithubRibbon {
+				display: none;
+			}
+		}
+		
+        .jumbotron {
+            padding-bottom:2rem;
+            margin-bottom:0;
+        }
+
+        section {
+            color: #696969;
+            padding-top:10px;
+        }
+
+        section.blue-section {
+            color: #d2d2d2;
+            background-color:rgb(2, 117, 216);
+        }
+
+        section.green-section {
+            color: #e5ece5;
+            background-color: #5cb85c;
+        }
+
+        section.orange-section {
+            color: #f7f0e6;
+            background-color: #e47107;
+        }
+
+		section .container h3 {
+            margin: 45px 0px;
+        }
+
+        div.section-card {
+            margin-bottom: 15px;
+        }
+
+        .section-card h4 {
+            margin: 0;
+            padding: 20px 20px 0 20px;
+        }
+
+        .section-card i.fa {
+            color: #c3c3c3;
+        }
+
+        .green-section .section-card i.fa {
+            color: #e5ece5;
+        }
+
+        .orange-section .section-card i.fa {
+            color: #e2c9a7;
+        }
+
+        .comics-section p.lead {
+            font-weight: 400;
+            padding: 0 40px 40px 40px;
+        }
+
+        #pJumboDescription {
+            font-size: 1.75rem;
+            line-height: 1.25;
+        }
+
+        #pTechnologyStack {
+            margin-top:0;
+            margin-bottom:15px;
+            background-color:#e3e4e4;
+            color:#a4a7b1;
+        }
+
+        #pCommunitySubtitle {
+            margin-top: 30px;
+            font-size: 1.75rem;
+            line-height: 1.25;
+        }
+
+	</style>
+</head>
+
+<body id="page-top">
+
+	<!-- NAVIGATION -->
+
+	<nav class="navbar navbar-fixed-top navbar-light bg-faded">
+		<div class="container">
+			<button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive"
+				aria-expanded="false" aria-label="Toggle navigation"></button>
+			<div class="collapse navbar-toggleable-md" id="navbarResponsive">
+				<a class="navbar-brand" href="#"><img src="assets/my/img/logo32.png" /> NWheels</a>
+				<ul class="nav navbar-nav float-lg-right">
+					<li class="nav-item active">
+						<a class="nav-link" href="#sectionWhat">What</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionHow">How</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionWhy">Why</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionEffect">The Effect</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionGettingStarted">Getting Started</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionGettingStarted">Community</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#sectionGettingStarted">FAQ</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<!-- HEADER -->
+
+	<header class="jumbotron">
+		<div class="container text-xs-center">
+            <!--div class="row">
+                <div class="hidden-xs-down col-sm-1">
+                    <p id="pTechnologyStack" class="lead">
+                        <i class="fa fa-windows fa-2x"></i>
+                        <i class="fa fa-linux fa-2x"></i>
+                        <i class="fa fa-apple fa-2x "></i>
+                        <span style="font-size:2.0rem"><strong>iOS</strong></span>
+                        <i class="fa fa-android fa-2x "></i>
+                        <i class="fa fa-html5 fa-2x "></i>
+                        <i class="fa fa-tv fa-2x "></i>
+                        <i class="fa fa-volume-control-phone fa-2x "></i>
+                    </p>
+                </div>
+                <div class="col-xs-12 col-sm-10"-->
+                    <h1 class="display-4">Reinvent. Reuse. Share</h1>
+                    <p id="pJumboDescription" class="lead">
+                        Revolutionary software ecosystem for super productive development of IoT and enterprise applications
+                    </p>
+                    <p class="lead">
+                        Open source - MIT license - Targets .NET Core
+                    </p>
+                    <p>
+                        <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
+                        <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
+                    </p>
+                    <p class="text-xs-center text-uppercase">
+                        The game is changing. Get ready.
+                    </p>
+                    <!--p>Reinventing a wheel? Don't do it. Join us here.</p-->
+                <!--/div>
+                <div class="hidden-xs-down col-sm-1">
+                </div-->
+            </div>
+		</div>
+	</header>
+
+    <p id="pTechnologyStack" class="lead text-xs-center">
+        <i class="fa fa-windows fa-2x"></i>
+        <i class="fa fa-linux fa-2x"></i>
+        <i class="fa fa-apple fa-2x "></i>
+        <span style="font-size:2.0rem"><strong>iOS</strong></span>
+        <i class="fa fa-android fa-2x "></i>
+        <i class="fa fa-html5 fa-2x "></i>
+    </p>
+
+	<div id="divGithubRibbon" style="position: absolute;top:0;right:0;z-index:2000;">
+		<a href="https://github.com/felix-b/NWheels" target="_blank"><img style="border: 0;" src="https://camo.githubusercontent.com/652c5b9acfaddf3a9c326fa6bde407b87f7be0f4/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f6f72616e67655f6666373630302e706e67"
+				alt="Fork me on GitHub" data-canonical-src="https://s3.amazonaws.com/github/ribbons/forkme_right_orange_ff7600.png"></a>
+	</div>
+
+	<!-- SECTION: GET READY -->
+
+
+	<!-- SECTION: WHAT -->
+
+	<section id="sectionWhat">
+		<div class="container">
+    		<h3 class="text-xs-center">What NWheels does</h3>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-calendar-check-o fa-4x"></i>
+                        <h4 class="card-title">Slashes costs and timeframes</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <span class="fa-stack fa-2x">
+                            <i class="fa fa-bug fa-stack-1x"></i>
+                            <i class="fa fa-ban fa-stack-2x"></i>
+                        </span>
+                        <h4 class="card-title">Improves software quality</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-thumbs-o-up fa-4x"></i>
+                        <h4 class="card-title">Reduces technical risks</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-unlock fa-4x"></i>
+                        <h4 class="card-title">Helps avoid cloud vendor lock-in</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-share-alt fa-4x"></i>
+                        <h4 class="card-title">Facilitates expertise sharing</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-hand-stop-o fa-4x"></i>
+                        <h4 class="card-title">Slows down reinvention phenomenon</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- SECTION: HOW -->
+
+	<section id="sectionHow" class="blue-section">
+		<div class="container">
+    		<h3 class="text-xs-center">How NWheels does it</h3>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-list-ul fa-4x"></i>
+                        <h4 class="card-title">Answers comprehensive list of architectural questions</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-gears fa-4x"></i>
+                        <h4 class="card-title">Implements the architecture as a runtime platform</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-flash fa-4x"></i>
+                        <h4 class="card-title">Eliminates non-unique and recurring tasks</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-cubes fa-4x"></i>
+                        <h4 class="card-title">Captures shared expertise in Building Block Domains</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-wrench fa-4x"></i>
+                        <h4 class="card-title">Allows right people do the right job</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-recycle fa-4x"></i>
+                        <h4 class="card-title">Implements integrated DevOps workflow</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- SECTION: WHY -->
+
+	<section id="sectionWhy">
+		<div class="container comics-section">
+            <div class="row" style="margin-top:30px;">
+                <div class="section-card col-xs-12 text-xs-center">
+                    <a href="http://xkcd.com/927/" target="_blank"><img src="assets/my/img/competing-frameworks.png" /></a>
+                </div>
+            </div>
+    		<h3 class="text-xs-center" style="margin-top:10px;margin-bottom:45px;">So. Why another framework?</h3>
+            <p>
+
+            </p>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6">
+                    <div class="text-xs-center">
+                        <h4 class="card-title">Ecosystem</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6">
+                    <div class="text-xs-center">
+                        <h4 class="card-title">Innovation</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+                <div class="row">
+					<div class="col-lg-2">
+                    </div>
+					<div class="col-xs-12 col-lg-8">
+                        <p class="lead text-xs-center">
+                            <i>
+                            We believe that existence of infrastructural ecosystem like NWheels will eventually slow down 
+                            the reinvention phenomenon, and take application development to a higher level of efficiency.
+                            </i> 
+                        </p>
+					</div>
+					<div class="col-lg-2">
+					</div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- SECTION: WHERE -->
+
+	<section id="sectionWhere" class="green-section">
+		<div class="container">
+    		<h3 class="text-xs-center">The effect of NWheels</h3>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-code fa-4x"></i>
+                        <h4 class="card-title">Code repository</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-gears fa-4x"></i>
+                        <h4 class="card-title">Downloads</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-flash fa-4x"></i>
+                        <h4 class="card-title">Documentation</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-cubes fa-4x"></i>
+                        <h4 class="card-title">Issue Tracker</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-wrench fa-4x"></i>
+                        <h4 class="card-title">Mailing List</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-recycle fa-4x"></i>
+                        <h4 class="card-title">Examples</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- SECTION: GETTING STARTED -->
+
+	<section id="sectionGettingStarted">
+		<div class="container">
+    		<h3 class="text-xs-center">Getting started</h3>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-code fa-4x"></i>
+                        <h4 class="card-title">Code repository</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-gears fa-4x"></i>
+                        <h4 class="card-title">Downloads</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-flash fa-4x"></i>
+                        <h4 class="card-title">Documentation</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-cubes fa-4x"></i>
+                        <h4 class="card-title">Issue Tracker</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-wrench fa-4x"></i>
+                        <h4 class="card-title">Mailing List</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div class="text-xs-center">
+                        <i class="fa fa-recycle fa-4x"></i>
+                        <h4 class="card-title">Examples</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- SECTION: CONTRIBUTORS -->
+
+	<section id="sectionCommunity" class="orange-section">
+		<div class="container">
+            <p id="pCommunitySubtitle" class="lead text-xs-center">
+                We are looking forward to building a large and active open source community. 
+            </p>
+            <p class="lead text-xs-center mb-3">
+                NWheels project would benefit from contributions by experienced professionals in many different areas. 
+                <br/>
+                The most demanded professional profiles are listed below.  
+            </p>
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Server core developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Server technology stack developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Client core developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">UI theme designer/developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Domain developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Domain expert</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Software architect/consultant</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Application security expert</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Technical writer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+
+	<!-- FOOTER -->
+
+	<footer class="text-center">
+		<div class="footer-above">
+			<div class="container">
+				<div class="row">
+					<div class="footer-col col-md-4">
+						<h3>Location</h3>
+						<p>3481 Melrose Place
+							<br>Beverly Hills, CA 90210</p>
+					</div>
+					<div class="footer-col col-md-4">
+						<h3>Around the Web</h3>
+						<ul class="list-inline">
+							<li>
+								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-facebook"></i></a>
+							</li>
+							<li>
+								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-google-plus"></i></a>
+							</li>
+							<li>
+								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-twitter"></i></a>
+							</li>
+							<li>
+								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-linkedin"></i></a>
+							</li>
+							<li>
+								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-dribbble"></i></a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer-col col-md-4">
+						<h3>About Freelancer</h3>
+						<p>Freelance is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com">Start Bootstrap</a>.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-below">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-12">
+						Copyright &copy; Felix Berman 2016
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
+
+	<div class="scroll-top page-scroll hidden-md-up">
+		<a class="btn btn-primary" href="#page-top">
+			<i class="fa fa-chevron-up"></i>
+		</a>
+	</div>
+
+	<!-- jQuery first, then Tether, then Bootstrap JS. -->
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js" integrity="sha384-3ceskX3iaEnIogmQchP8opvBy3Mi7Ce34nWjpBIwVTHfGYWQS9jwHDVRnpKKHJg7"
+		crossorigin="anonymous"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.3.7/js/tether.min.js" integrity="sha384-XTs3FgkjiBgo8qjEjBk0tGmf3wPrWtA6coPfQDfFEY8AnYJwjalXCiosYRBIBZX8"
+		crossorigin="anonymous"></script>
+	<script src="assets/bootstrap/4.0-alpha5/js/bootstrap.min.js"></script>
+</body>
+
+</html>
