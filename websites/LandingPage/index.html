@@ -126,10 +126,27 @@
         }
 
         #pTechnologyStack {
-            margin-top:0;
-            margin-bottom:15px;
             background-color:#e3e4e4;
             color:#a4a7b1;
+            /*background-color: #0275d8;
+            color: rgb(221, 228, 234);*/
+        }
+
+        p.important-sticky-message {
+            padding:5px;
+            background-color: #d9534f;
+            color: white;
+        }
+
+        .technology-stack {
+            margin: 0;
+        }
+        .important-sticky-message {
+            margin: 0 0 15px 0;
+        }
+        .sub-jumbotron p, .technology-stack p {
+            margin: 0;
+            padding: 0;
         }
 
         #pCommunitySubtitle {
@@ -182,50 +199,42 @@
 
 	<header class="jumbotron">
 		<div class="container text-xs-center">
-            <!--div class="row">
-                <div class="hidden-xs-down col-sm-1">
-                    <p id="pTechnologyStack" class="lead">
-                        <i class="fa fa-windows fa-2x"></i>
-                        <i class="fa fa-linux fa-2x"></i>
-                        <i class="fa fa-apple fa-2x "></i>
-                        <span style="font-size:2.0rem"><strong>iOS</strong></span>
-                        <i class="fa fa-android fa-2x "></i>
-                        <i class="fa fa-html5 fa-2x "></i>
-                        <i class="fa fa-tv fa-2x "></i>
-                        <i class="fa fa-volume-control-phone fa-2x "></i>
-                    </p>
-                </div>
-                <div class="col-xs-12 col-sm-10"-->
-                    <h1 class="display-4">Reinvent. Reuse. Share</h1>
-                    <p id="pJumboDescription" class="lead">
-                        Revolutionary software ecosystem for super productive development of IoT and enterprise applications
-                    </p>
-                    <p class="lead">
-                        Open source - MIT license - Targets .NET Core
-                    </p>
-                    <p>
-                        <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
-                        <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
-                    </p>
-                    <p class="text-xs-center text-uppercase">
-                        The game is changing. Get ready.
-                    </p>
-                    <!--p>Reinventing a wheel? Don't do it. Join us here.</p-->
-                <!--/div>
-                <div class="hidden-xs-down col-sm-1">
-                </div-->
-            </div>
-		</div>
+            <h1 class="display-4">Reinvent. Reuse. Share</h1>
+            <p id="pJumboDescription" class="lead">
+                Revolutionary software ecosystem for super productive development of IoT and enterprise applications
+            </p>
+            <p class="lead">
+                Open source - MIT license - Targets .NET Core
+            </p>
+            <p>
+                <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
+                <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
+            </p>
+            <p class="text-xs-center text-uppercase">
+                The game is changing. Get ready.
+            </p>
+        </div>
 	</header>
 
-    <p id="pTechnologyStack" class="lead text-xs-center">
-        <i class="fa fa-windows fa-2x"></i>
-        <i class="fa fa-linux fa-2x"></i>
-        <i class="fa fa-apple fa-2x "></i>
-        <span style="font-size:2.0rem"><strong>iOS</strong></span>
-        <i class="fa fa-android fa-2x "></i>
-        <i class="fa fa-html5 fa-2x "></i>
-    </p>
+    <header class="technology-stack">
+        <p id="pTechnologyStack" class="text-xs-center">
+            <i class="fa fa-windows fa-2x"></i>
+            <i class="fa fa-linux fa-2x"></i>
+            <i class="fa fa-apple fa-2x "></i>
+            <span style="font-size:2.0rem">iOS</span>
+            <i class="fa fa-android fa-2x "></i>
+            <i class="fa fa-html5 fa-2x "></i>
+        </p>
+    </header>
+
+    <header class="important-sticky-messages">
+        <p class="important-sticky-message">
+            <i class="fa fa-hand-o-right fa-lg align-middle"></i> UNDER DEVELOPMENT: features mentioned on this page may not yet exist, or be unstable. 
+        </p>
+        <p class="important-sticky-message">
+            <i class="fa fa-hand-o-right fa-lg align-middle"></i> CALL FOR CONTRIBUTORS: we are looking forward to creating an open source community. Read more...  
+        </p>
+    </header>
 
 	<div id="divGithubRibbon" style="position: absolute;top:0;right:0;z-index:2000;">
 		<a href="https://github.com/felix-b/NWheels" target="_blank"><img style="border: 0;" src="https://camo.githubusercontent.com/652c5b9acfaddf3a9c326fa6bde407b87f7be0f4/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f6f72616e67655f6666373630302e706e67"
