@@ -132,18 +132,25 @@
             color: rgb(221, 228, 234);*/
         }
 
-        p.important-sticky-message {
+        /*header.important-sticky-messages p.alert {
             padding:5px;
             background-color: #d9534f;
             color: white;
+            margin:0;
+        }*/
+
+        header.important-sticky-messages div.container{
+            padding-top:50px;
+        }
+
+        header.important-sticky-messages p.alert {
+            margin-bottom:5px;
         }
 
         .technology-stack {
             margin: 0;
         }
-        .important-sticky-message {
-            margin: 0 0 15px 0;
-        }
+
         .sub-jumbotron p, .technology-stack p {
             margin: 0;
             padding: 0;
@@ -153,6 +160,61 @@
             margin-top: 30px;
             font-size: 1.75rem;
             line-height: 1.25;
+        }
+
+        .btn-success {
+            color: #fff;
+            background-color: #06b04f;
+            border-color: #06b04f;
+        }
+
+        .btn-success:hover {
+            background-color: #058f41;
+            border-color: #058f41;
+        }
+
+        .alert strong {
+            font-weight: 600;
+        }
+
+        .alert i {
+            min-width: 25px;
+        }
+
+        .alert a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        .alert-warning {
+            background-color: #f27600;
+            border-color: #f17600;
+            color: #ffffff;
+        }
+        
+        .alert-info {
+            background-color: #cfe9ff;
+            border-color: #bcdff1;
+            color: #06457b;
+        }
+
+        .alert-success {
+            background-color: #c6ead6;
+            border-color: #b6d7c4;
+        }
+
+        .alert-danger {
+            background-color: #de403d;
+            border-color: #de403d;
+            color: white;
+        }
+
+        .text-success {
+            color: #06b04f!important;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
         }
 
 	</style>
@@ -167,7 +229,7 @@
 			<button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive"
 				aria-expanded="false" aria-label="Toggle navigation"></button>
 			<div class="collapse navbar-toggleable-md" id="navbarResponsive">
-				<a class="navbar-brand" href="#"><img src="assets/my/img/logo32.png" /> NWheels</a>
+				<a class="navbar-brand" href="#"><img src="assets/my/img/logo32.png" /> <span class="text-primary">N</span><span class="text-success">Wheels</span></a>
 				<ul class="nav navbar-nav float-lg-right">
 					<li class="nav-item active">
 						<a class="nav-link" href="#sectionWhat">What</a>
@@ -227,13 +289,22 @@
         </p>
     </header>
 
+
     <header class="important-sticky-messages">
-        <p class="important-sticky-message">
-            <i class="fa fa-hand-o-right fa-lg align-middle"></i> UNDER DEVELOPMENT: features mentioned on this page may not yet exist, or be unstable. 
-        </p>
-        <p class="important-sticky-message">
-            <i class="fa fa-hand-o-right fa-lg align-middle"></i> CALL FOR CONTRIBUTORS: we are looking forward to creating an open source community. Read more...  
-        </p>
+		<div class="container">
+            <p class="alert alert-danger alert-dismissible">
+                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <i class="fa fa-warning align-middle"></i> <strong>Development in Progress</strong>: features mentioned on this website may not yet exist, or be unstable. <a href="">Read more...</a> 
+            </p>
+            <p class="alert alert-warning alert-dismissible">
+                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <i class="fa fa-hand-o-right fa-lg align-middle"></i> <strong>Call for Contributors</strong>: we are looking forward to creating an open source community. <a href="">Read more...</a>  
+            </p>
+        </div>
     </header>
 
 	<div id="divGithubRibbon" style="position: absolute;top:0;right:0;z-index:2000;">
