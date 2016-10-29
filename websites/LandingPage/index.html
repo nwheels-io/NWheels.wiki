@@ -25,14 +25,49 @@
 
 	<style>
 		@media (max-width: 991px) {
+            nav {
+                background-color: #012c50 !important;
+            }
 			nav div.container {
 				padding: 0;
 				margin: 0;
 			}
+            nav ul.nav {
+                padding-top: 5px;
+                /*padding-left: 26px;*/
+            }
+            .navbar-light .navbar-toggler {
+                background-image: url(data:image/svg+xml;charset=utf8,%3Csvg%20viewBox%3D%270%200%2032%2032%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%3E%3Cpath%20stroke%3D%27rgb%28255%2C%20255%2C%20255%29%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-miterlimit%3D%2710%27%20d%3D%27M4%208h24M4%2016h24M4%2024h24%27%2F%3E%3C%2Fsvg%3E) !important;
+                border-color: white !important;
+            }
 			header div.container {
-				padding-top: 70px;
+				padding-top: 50px;
 			}
-		}
+            a.navbar-brand {
+                padding-left: 40px;
+                background-image: url(assets/my/img/logo32.png);
+                background-repeat: no-repeat;
+                background-position: 2px 3px;                
+            }
+	        .navbar .collapse.in { 
+                max-height:300px!important; 
+                overflow-y:scroll!important; 
+                overflow-x:hidden!important; 
+            }
+
+            #pJumboDescription {
+                font-size: 1.5rem !important;                
+            }
+
+            h1.display-4 {
+                margin-top: 30px;
+                font-weight: 400;
+            }
+
+            h2.display-4 {
+                font-size: 2rem;
+            }
+    	}
 		
 		@media (min-width: 992px) {
 			/*
@@ -53,6 +88,69 @@
                 margin-left: 100px;
                 margin-right: 100px;                
             }
+
+            nav {
+                border-radius:0;
+                transition: height 200ms, background-color 100ms;
+                height:55px;
+                box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.2), 0 0px 20px 0 rgba(0, 0, 0, 0.19);
+                background-color: #023866 !important;
+                /*transition-timing-function: linear;*/
+            }
+
+            nav.full-size {
+                padding-top: 0;
+                padding-bottom: 0;
+                height:85px;
+                background-color: rgba(0, 0, 0, 0.19) !important;
+                box-shadow: none;
+            }
+
+            #navbarResponsive {
+                background-image: url(assets/my/img/logo32.png);
+                background-repeat: no-repeat;
+                background-position: 2px 3px;
+            }
+
+            .full-size #navbarResponsive {
+                height: 5.25rem;
+                background-image: url(assets/my/img/logo64.png);
+                background-position: 2px 10px;
+            }
+
+            a.navbar-brand {
+                padding-left: 40px;
+            }
+
+            nav.full-size a.navbar-brand {
+                padding-left: 80px;
+            }
+
+            nav.full-size a.navbar-brand {
+            }
+
+            nav.full-size .navbar-brand {
+                font-size: 3rem;
+            }
+
+            nav.full-size ul.nav {
+                margin-top:22px;
+            }
+
+            a.nav-link {
+                color: #c5e4ff;
+            }
+
+            a.nav-link.active {
+                background-color:#079e48 !important;
+            }
+
+            a.nav-link:hover {
+                color: #fff;
+                background-color: #3f7fb5;    
+            }
+            
+            
 		}
 
 		@media (min-width: 1201px) {
@@ -72,54 +170,6 @@
             position: relative;
         }
 
-        nav {
-            border-radius:0;
-            transition: height 300ms, background-color 100ms;
-            height:55px;
-            box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.2), 0 0px 20px 0 rgba(0, 0, 0, 0.19);
-            background-color: #023866 !important;
-            /*transition-timing-function: linear;*/
-        }
-
-        nav.full-size {
-            padding-top: 0;
-            padding-bottom: 0;
-            height:85px;
-            background-color: rgba(0, 0, 0, 0.19) !important;
-            box-shadow: none;
-        }
-
-        #navbarResponsive {
-            background-image: url(assets/my/img/logo32.png);
-            background-repeat: no-repeat;
-            background-position: 2px 3px;
-        }
-
-        .full-size #navbarResponsive {
-            height: 5.25rem;
-            background-image: url(assets/my/img/logo64.png);
-            background-position: 2px 10px;
-        }
-
-        a.navbar-brand {
-            padding-left: 40px;
-        }
-
-        nav.full-size a.navbar-brand {
-            padding-left: 80px;
-        }
-
-        nav.full-size a.navbar-brand {
-        }
-
-        nav.full-size .navbar-brand {
-            font-size: 3rem;
-        }
-
-        /*nav.full-size .nav-link {
-            font-size: 1.1rem;
-        }*/
-        
         .jumbotron {
             padding-bottom:2rem;
             margin-bottom:0;
@@ -322,7 +372,11 @@
 
 	<header class="jumbotron">
 		<div class="container text-xs-center">
-            <h1 class="display-4">Reinvent. Reuse. Share</h1>
+            <h2 class="display-4">Reinvent. Reuse. Share</h2>
+            <h1 class="display-4 hidden-lg-up">
+                <img src="assets/my/img/logo128.png"/><br/>
+                <span class="text-primary">N</span><span class="text-success">Wheels</span>
+            </h1>
             <p id="pJumboDescription" class="lead">
                 Revolutionary software ecosystem for super productive development of IoT and enterprise applications
             </p>
@@ -545,7 +599,7 @@
 		<div class="container comics-section">
             <div class="row" style="margin-top:30px;">
                 <div class="section-card col-xs-12 text-xs-center">
-                    <a href="http://xkcd.com/927/" target="_blank"><img src="assets/my/img/competing-frameworks.png" /></a>
+                    <a href="http://xkcd.com/927/" target="_blank"><img src="assets/my/img/competing-frameworks.png" class="img-fluid"/></a>
                 </div>
             </div>
     		<h3 class="text-xs-center" style="margin-top:10px;margin-bottom:45px;">So. Why another framework?</h3>
@@ -572,19 +626,20 @@
                             content than the first to show that equal height action.</p>
                     </div>
                 </div>
-                <div class="row">
-					<div class="col-lg-2">
-                    </div>
-					<div class="col-xs-12 col-lg-8">
-                        <p class="lead text-xs-center">
-                            <i>
-                            We believe that existence of infrastructural ecosystem like NWheels will eventually slow down 
-                            the reinvention phenomenon, and take application development to a higher level of efficiency.
-                            </i> 
-                        </p>
-					</div>
-					<div class="col-lg-2">
-					</div>
+
+            </div>
+            <div class="row">
+                <div class="col-lg-2">
+                </div>
+                <div class="col-xs-12 col-lg-8">
+                    <p class="lead text-xs-center">
+                        <i>
+                        We believe that existence of infrastructural ecosystem like NWheels will eventually slow down 
+                        the reinvention phenomenon, and take application development to a higher level of efficiency.
+                        </i> 
+                    </p>
+                </div>
+                <div class="col-lg-2">
                 </div>
             </div>
         </div>
@@ -1043,6 +1098,16 @@
 
     <script>
         $(document).ready(function() {
+            //Stack menu when collapsed
+            $('#navbarResponsive').on('show.bs.collapse', function() {
+                $('.nav-pills').addClass('nav-stacked');
+            });
+
+            //Unstack menu when not collapsed
+            $('#navbarResponsive').on('hide.bs.collapse', function() {
+                $('.nav-pills').removeClass('nav-stacked');
+            });
+
             $(window).scroll(function() {
                 if ($(document).scrollTop() < 100) {
                     $('nav').addClass('full-size');
