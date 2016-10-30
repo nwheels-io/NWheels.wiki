@@ -55,6 +55,10 @@
                 overflow-x:hidden!important; 
             }
 
+			#divGithubRibbon {
+				display: none;
+			}
+
             #pJumboDescription {
                 font-size: 1.5rem !important;                
             }
@@ -84,11 +88,6 @@
 				padding-bottom: 0;
 				font-size: 1.5rem;
 			}
-            #pJumboDescription {
-                margin-left: 100px;
-                margin-right: 100px;                
-            }
-
             nav {
                 border-radius:0;
                 transition: height 200ms, background-color 100ms;
@@ -114,8 +113,7 @@
 
             .full-size #navbarResponsive {
                 height: 5.25rem;
-                background-image: url(assets/my/img/logo64.png);
-                background-position: 2px 10px;
+                background: none;
             }
 
             a.navbar-brand {
@@ -123,7 +121,7 @@
             }
 
             nav.full-size a.navbar-brand {
-                padding-left: 80px;
+                display:none;
             }
 
             nav.full-size a.navbar-brand {
@@ -135,6 +133,21 @@
 
             nav.full-size ul.nav {
                 margin-top:22px;
+            }
+
+            nav.full-size .nav {
+                display: inline-block;
+                float: none !important;
+                vertical-align: top;
+            }
+
+            nav.full-size .collapse {
+                text-align: center;
+            }
+
+            nav.full-size a.nav-link:hover {
+                color: #fff;
+                background-color: #079e48;    
             }
 
             a.nav-link {
@@ -150,7 +163,19 @@
                 background-color: #3f7fb5;    
             }
             
-            
+            h1.display-4 {
+                font-weight:400;
+            }
+
+            h2.display-4 {
+                font-size: 2.5rem;
+                margin-bottom: 30px;
+            }
+
+            #pJumboDescription {
+                margin-left: 100px;
+                margin-right: 100px;                
+            }
 		}
 
 		@media (min-width: 1201px) {
@@ -160,10 +185,7 @@
             }
         }
 		
-		@media (max-width: 1399px) {
-			#divGithubRibbon {
-				display: none;
-			}
+		@media (max-width: 1200px) {
 		}
 
         body {
@@ -320,12 +342,21 @@
             color: white;
         }
 */
+        .text-primary {
+            color: #238de8!important;
+        }
+
         .text-success {
             color: #06b04f!important;
         }
 
+        .btn-primary:hover {
+            background-color: #036ac3;
+            border-color: #036ac3;
+        }
+
         .navbar-brand {
-            font-weight: 700;
+            font-weight: 500;
         }
 
 	</style>
@@ -352,16 +383,16 @@
 						<a class="nav-link" href="#sectionWhy">Why</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href="#sectionEffect">Effect</a>
+						<a class="nav-link" href="#sectionEffect">The Effect</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href="#sectionGettingStarted">Get Started</a>
+						<a class="nav-link" href="#sectionGettingStarted">Getting Started</a>
 					</li>
 					<li class="nav-item">
 						<a class="nav-link" href="#sectionCommunity">Community</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href="#sectionFAQ">FAQ</a>
+						<a class="nav-link" href="#sectionFAQ">F.A.Q.</a>
 					</li>
 				</ul>
 			</div>
@@ -373,7 +404,7 @@
 	<header class="jumbotron">
 		<div class="container text-xs-center">
             <h2 class="display-4">Reinvent. Reuse. Share</h2>
-            <h1 class="display-4 hidden-lg-up">
+            <h1 class="display-4">
                 <img src="assets/my/img/logo128.png"/><br/>
                 <span class="text-primary">N</span><span class="text-success">Wheels</span>
             </h1>
@@ -381,7 +412,7 @@
                 Revolutionary software ecosystem for super productive development of IoT and enterprise applications
             </p>
             <p>
-                <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
+                <a class="btn btn-primary btn-lg" href="#" role="button">See Demo</a>
                 <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
             </p>
             <p class="lead">
