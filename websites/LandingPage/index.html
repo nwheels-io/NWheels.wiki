@@ -20,8 +20,8 @@
 	<!-- Font Awesome -->
 	<link rel="stylesheet" href="assets/font-awesome/4.6.3/css/font-awesome.min.css">
 
-	<link rel="stylesheet" href="assets/jquery-ui/1.12/css/jquery-ui.min.css">
-	<link rel="stylesheet" href="assets/jquery-ui/1.12/css/jquery-ui.theme.min.css">
+	<!--link rel="stylesheet" href="assets/jquery-ui/1.12/css/jquery-ui.min.css">
+	<link rel="stylesheet" href="assets/jquery-ui/1.12/css/jquery-ui.theme.min.css"-->
 
 	<style>
 		@media (max-width: 991px) {
@@ -160,7 +160,7 @@
 
             a.nav-link:hover {
                 color: #fff;
-                background-color: #3f7fb5;    
+                background-color: #0c4c82;    
             }
             
             h1.display-4 {
@@ -272,12 +272,34 @@
             margin:0;
         }*/
 
-        header.important-sticky-messages div.container{
-            padding-top:50px;
+        header.important-sticky-messages {
+            margin-top:20px;
         }
 
-        header.important-sticky-messages p.alert {
-            margin-bottom:5px;
+        /*
+        header.important-sticky-messages.fixed-messages {
+            margin-top:0;
+            position: fixed;
+            top: 60px;
+            background: red;
+            z-index: 2000;
+            left: 0;
+            right: 0;
+            padding-top: 20px;
+        }
+        */
+
+        header.important-sticky-messages div.container{
+            padding-top:0;
+        }
+
+        header.important-sticky-messages div.alert i {
+            margin:10px 15px 0 0;
+            float:left;
+        }
+
+        header.important-sticky-messages.fixed-messages .card {
+            z-index:2000;
         }
 
         .technology-stack {
@@ -316,6 +338,7 @@
 
         .alert a {
             color: inherit;
+            font-weight: 500;
         }
 
 /*
@@ -362,7 +385,7 @@
 	</style>
 </head>
 
-<body id="page-top" data-spy="scroll" data-target="#navMain">
+<body id="page-top" data-spy="scroll" data-target="#navMain" data-offset="50">
 
 	<!-- NAVIGATION -->
 
@@ -371,7 +394,7 @@
 			<button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive"
 				aria-expanded="false" aria-label="Toggle navigation"></button>
 			<div class="collapse navbar-toggleable-md" id="navbarResponsive">
-				<a class="navbar-brand" href="#"><span class="text-primary">N</span><span class="text-success">Wheels</span></a>
+				<a class="navbar-brand" href="#page-top"><span class="text-primary">N</span><span class="text-success">Wheels</span></a>
 				<ul class="nav nav-pills float-lg-right" role="tablist">
 					<li class="nav-item active">
 						<a class="nav-link" href="#sectionWhat">What</a>
@@ -403,16 +426,16 @@
 
 	<header class="jumbotron">
 		<div class="container text-xs-center">
-            <h2 class="display-4">Reinvent. Reuse. Share</h2>
+            <h2 class="display-4">Reinvent. Reuse. Share.</h2>
             <h1 class="display-4">
                 <img src="assets/my/img/logo128.png"/><br/>
                 <span class="text-primary">N</span><span class="text-success">Wheels</span>
             </h1>
             <p id="pJumboDescription" class="lead">
-                Revolutionary software ecosystem for super productive development of IoT and enterprise applications
+                Revolutionary software ecosystem for super productive development of enterprise applications
             </p>
             <p>
-                <a class="btn btn-primary btn-lg" href="#" role="button">See Demo</a>
+                <a class="btn btn-primary btn-lg" href="#" role="button">Learn More</a>
                 <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
             </p>
             <p class="lead">
@@ -435,27 +458,29 @@
         </p>
     </header>
 
-
     <header class="important-sticky-messages">
 		<div class="container">
-            <p class="alert alert-warning alert-dismissible">
-                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                    <span aria-hidden="true">&times;</span>
-                </button>
-                <i class="fa fa-warning align-middle"></i> <strong>Development in Progress</strong>: features mentioned on this website may not yet exist, or be unstable. <a href="">Read more...</a> 
-            </p>
-            <p class="alert alert-info alert-dismissible">
-                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                    <span aria-hidden="true">&times;</span>
-                </button>
-                <i class="fa fa-hand-o-right fa-lg align-middle"></i> <strong>Call for Contributors</strong>: we are looking forward to building a large and active open source community. <a href="#sectionCommunity">Read more...</a>  
-            </p>
+            <div class="card-deck-wrapper">
+                <div class="card-deck">
+                    <div class="card alert alert-warning alert-dismissible">
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                        <i class="fa fa-2x fa-warning align-middle"></i> <strong>Development in Progress</strong>: features mentioned on this website may not yet exist, or be unstable. <a href="">Read more...</a> 
+                    </div>
+                    <div class="card alert alert-info alert-dismissible">
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                        <i class="fa fa-2x fa-hand-o-right align-middle"></i> <strong>Call for Contributors</strong>: we are looking forward to building a large and active open source community. <a href="#sectionCommunity">Read more...</a>  
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
 	<div id="divGithubRibbon" style="position: absolute;top:0;right:0;z-index:2000;">
-		<a href="https://github.com/felix-b/NWheels" target="_blank"><img style="border: 0;" src="https://camo.githubusercontent.com/652c5b9acfaddf3a9c326fa6bde407b87f7be0f4/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f6f72616e67655f6666373630302e706e67"
-				alt="Fork me on GitHub" data-canonical-src="https://s3.amazonaws.com/github/ribbons/forkme_right_orange_ff7600.png"></a>
+		<a href="https://github.com/felix-b/NWheels" target="_blank"><img style="border: 0;" src="assets/my/img/fork-me-on-github-orange.png" alt="Fork me on GitHub"></a>
 	</div>
 
 	<!-- SECTION: GET READY -->
@@ -1120,12 +1145,13 @@
 
 	<!-- jQuery first, then Tether, then Bootstrap JS. -->
 
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js" integrity="sha384-3ceskX3iaEnIogmQchP8opvBy3Mi7Ce34nWjpBIwVTHfGYWQS9jwHDVRnpKKHJg7"
+	<script src="assets/jquery/3.1.1/jquery.min.js" integrity="sha384-3ceskX3iaEnIogmQchP8opvBy3Mi7Ce34nWjpBIwVTHfGYWQS9jwHDVRnpKKHJg7"
 		crossorigin="anonymous"></script>
 	<!--script src="assets/jquery-ui/1.12/js/jquery-ui.min.js"></script-->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.3.7/js/tether.min.js" integrity="sha384-XTs3FgkjiBgo8qjEjBk0tGmf3wPrWtA6coPfQDfFEY8AnYJwjalXCiosYRBIBZX8"
+	<script src="assets/tether/1.3.7/tether.min.js" integrity="sha384-XTs3FgkjiBgo8qjEjBk0tGmf3wPrWtA6coPfQDfFEY8AnYJwjalXCiosYRBIBZX8"
 		crossorigin="anonymous"></script>
 	<script src="assets/bootstrap/4.0-alpha5/js/bootstrap.min.js"></script>
+    <script src="assets/jquery-easing/1.3/jquery.easing.min.js"></script>
 
     <script>
         $(document).ready(function() {
@@ -1139,13 +1165,31 @@
                 $('.nav-pills').removeClass('nav-stacked');
             });
 
-            $(window).scroll(function() {
+            var fullSizeNavbarHandler = function() {
                 if ($(document).scrollTop() < 100) {
                     $('nav').addClass('full-size');
                 } else {
                     $('nav').removeClass('full-size');
                 }
+
+                /*if ($(document).scrollTop() < 660) {
+                    $('header.important-sticky-messages').removeClass('fixed-messages');
+                } else {
+                    $('header.important-sticky-messages').addClass('fixed-messages');
+                }*/
+            };
+
+            fullSizeNavbarHandler();
+            $(window).scroll(fullSizeNavbarHandler);
+
+            $('a[href*="#"]:not([href="#"])').click(function(event) {
+                var $anchor = $(this);
+                $('html, body').stop().animate({
+                    scrollTop: ($($anchor.attr('href')).offset().top - 30)
+                }, 500, 'easeInQuad');
+                event.preventDefault();
             });
+
         });
     </script>
 </body>
