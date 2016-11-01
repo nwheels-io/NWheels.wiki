@@ -59,7 +59,7 @@
 				display: none;
 			}
 
-            #pJumboDescription {
+            .jumboDescription {
                 font-size: 1.5rem !important;                
             }
 
@@ -172,17 +172,21 @@
                 margin-bottom: 30px;
             }
 
+            /*
             #pJumboDescription {
                 margin-left: 100px;
                 margin-right: 100px;                
             }
+            */
 		}
 
 		@media (min-width: 1201px) {
+            /*
             #pJumboDescription {
                 margin-left: 200px;
                 margin-right: 200px;                
             }
+            */
         }
 		
 		@media (max-width: 1200px) {
@@ -251,11 +255,51 @@
             padding: 0 40px 40px 40px;
         }
 
-        #pJumboDescription {
-            margin-top: 20px;
+        #pJumboLogo {
+            margin-top: 0;
+            margin-bottom: 0;
+            padding-top:0;
+            font-size: 3.5rem;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        #pJumboLogo img {
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        #pJumboTitle1 {
+            margin-top: 0;
+            margin-bottom: 33px;
+            font-size: 2.5rem;
+            font-weight: 300;
+            line-height: 1.1;
+        }
+
+        #pJumboTitle2 {
+            margin-top: 0;
             margin-bottom: 30px;
             font-size: 1.75rem;
+            font-weight: 300;
             line-height: 1.25;
+        }
+
+        #pJumboTitle3 {
+            margin-top: 0;
+            margin-bottom: 45px;
+            font-size: 2.25rem;
+            font-weight: 300;
+            line-height: 1.1;
+            color: #cbd1d4;
+        }
+
+        #pJumboTitle4 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+            font-weight: 300;
+            line-height: 1.5;
         }
 
         #pTechnologyStack {
@@ -365,6 +409,10 @@
             color: white;
         }
 */
+        .text-orange {
+            color: #d68f4e;
+        }
+
         .text-primary {
             color: #238de8!important;
         }
@@ -425,22 +473,35 @@
 	<!-- HEADER -->
 
 	<header class="jumbotron">
-		<div class="container text-xs-center">
-            <h2 class="display-4">Reinvent. Reuse. Share.</h2>
-            <h1 class="display-4">
-                <img src="assets/my/img/logo128.png"/><br/>
-                <span class="text-primary">N</span><span class="text-success">Wheels</span>
-            </h1>
-            <p id="pJumboDescription" class="lead">
-                Revolutionary software ecosystem for super productive development of enterprise applications
-            </p>
-            <p>
-                <a class="btn btn-primary btn-lg" href="#" role="button">Learn More</a>
-                <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
-            </p>
-            <p class="lead">
-                Open source - MIT license - Targets .NET Core
-            </p>
+		<div class="container">
+            <div class="row">
+                <div class="col-lg-3 text-xs-right">
+                    <h1 id="pJumboLogo">
+                        <img src="assets/my/img/logo128.png"/><br/>
+                        <span class="text-primary">N</span><span class="text-success">Wheels</span>
+                    </h1>
+                </div>                
+                <div class="col-lg-9 text-xs-left">
+                    <h2 id="pJumboTitle1">
+                        <span class="text-orange">Reinvent</span>. 
+                        <span class="text-success">Reuse</span>. 
+                        <span class="text-primary">Share</span>. 
+                    </h2>
+                    <p id="pJumboTitle2">
+                        Revolutionary software ecosystem for super productive development of enterprise applications, custom and off-the-shelf products
+                    </p>
+                    <p id="pJumboTitle3" class="text-orange">
+                        Deliver times faster than ever thought possible
+                    </p>
+                    <p>
+                        <a class="btn btn-primary btn-lg" href="#" role="button">Learn More</a>
+                        <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
+                    </p>
+                    <p id="pJumboTitle4">
+                        Open source - MIT license - Targets .NET Core
+                    </p>
+                </div>
+            </div>                
             <!--p class="text-xs-center text-uppercase">
                 The game is changing. Get ready.
             </p-->
@@ -499,8 +560,12 @@
                         <h4 class="card-title">Slashes costs and timeframes</h4>
                     </div>
                     <div class="card-block">
-                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
-                            bit longer.</p>
+                        <p class="card-text">
+                            Work in short and rapid increments. 
+                            Get early customer feedback.
+                            Deliver production-ready solutions times faster than ever thought possible.
+                                
+                        </p>
                     </div>
                 </div>
 
