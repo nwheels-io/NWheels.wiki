@@ -24,6 +24,126 @@
 	<link rel="stylesheet" href="assets/jquery-ui/1.12/css/jquery-ui.theme.min.css"-->
 
 	<style>
+		@media (max-width: 428px) {
+            #pJumboLogo .logo-large {
+                display:none;
+            }
+            #pJumboLogo .logo-small {
+                display:inline;
+            }
+
+            #pJumboLogo {
+                display:inline-block;
+                margin-top: 30px;
+                margin-bottom: 0;
+                padding-top:0;
+                font-size: 2.75rem;
+                font-weight: 400;
+                line-height: 1.1;
+            }
+
+            #pJumboLogo img {
+                margin-left:-10px;
+            }
+
+            #pJumboTitle1 {
+                padding-left: 1px;
+                margin-top:-3px;
+                font-size: 1.5rem;
+                font-weight: 300;
+            }
+
+            #pJumboTitle2 {
+                margin-top: 40px;
+                margin-bottom: 0;
+                font-size: 1.75rem;
+                font-weight: 300;
+                line-height: 1.25;
+            }
+
+            #pJumboTitle3 {
+                margin-top: 40px;
+                margin-bottom: 0;
+                font-size: 1.75rem;
+                font-weight: 300;
+                line-height: 1.1;
+                color: #cbd1d4;
+            }
+
+            #pJumboTitle4 {
+                margin-top: 30px;
+                margin-bottom: 0;
+                font-size: 1.25rem;
+                font-weight: 300;
+                line-height: 1.5;
+            }
+
+            #pCallForAction {
+                margin-top:50px;
+            }
+
+            #pCallForAction .btn {
+                width: 100%;
+                margin-top:5px;
+            }
+        }
+        @media (min-width: 429px) {
+            #pJumboLogo .logo-large {
+                display:inline;
+            }
+            #pJumboLogo .logo-small {
+                display:none;
+            }
+            #pJumboLogo {
+                display:inline-block;
+                margin-top: 30px;
+                margin-bottom: 0;
+                padding-top:0;
+                font-size: 3.5rem;
+                font-weight: 400;
+                line-height: 1.1;
+            }
+
+            #pJumboLogo img {
+                margin-left:-10px;
+            }
+
+            #pJumboTitle1 {
+                margin-top:-3px;
+                font-size: 2rem;
+                font-weight: 300;
+                padding-left:3px;
+            }
+
+            #pJumboTitle2 {
+                margin-top: 40px;
+                margin-bottom: 0;
+                font-size: 1.75rem;
+                font-weight: 300;
+                line-height: 1.25;
+            }
+
+            #pJumboTitle3 {
+                margin-top: 50px;
+                margin-bottom: 0;
+                font-size: 2.25rem;
+                font-weight: 300;
+                line-height: 1.1;
+                color: #cbd1d4;
+            }
+
+            #pJumboTitle4 {
+                margin-top: 30px;
+                margin-bottom: 0;
+                font-size: 1.25rem;
+                font-weight: 300;
+                line-height: 1.5;
+            }
+
+            #pCallForAction {
+                margin-top:50px;
+            }
+        }
 		@media (max-width: 991px) {
             nav {
                 background-color: #012c50 !important;
@@ -255,52 +375,6 @@
             padding: 0 40px 40px 40px;
         }
 
-        #pJumboLogo {
-            margin-top: 0;
-            margin-bottom: 0;
-            padding-top:0;
-            font-size: 3.5rem;
-            font-weight: 400;
-            line-height: 1.1;
-        }
-
-        #pJumboLogo img {
-            margin-top: 10px;
-            margin-bottom: 20px;
-        }
-
-        #pJumboTitle1 {
-            margin-top: 0;
-            margin-bottom: 33px;
-            font-size: 2.5rem;
-            font-weight: 300;
-            line-height: 1.1;
-        }
-
-        #pJumboTitle2 {
-            margin-top: 0;
-            margin-bottom: 30px;
-            font-size: 1.75rem;
-            font-weight: 300;
-            line-height: 1.25;
-        }
-
-        #pJumboTitle3 {
-            margin-top: 0;
-            margin-bottom: 45px;
-            font-size: 2.25rem;
-            font-weight: 300;
-            line-height: 1.1;
-            color: #cbd1d4;
-        }
-
-        #pJumboTitle4 {
-            margin-top: 0;
-            margin-bottom: 1rem;
-            font-size: 1.25rem;
-            font-weight: 300;
-            line-height: 1.5;
-        }
 
         #pTechnologyStack {
             background-color:#e3e4e4;
@@ -475,27 +549,29 @@
 	<header class="jumbotron">
 		<div class="container">
             <div class="row">
-                <div class="col-lg-3 text-xs-right">
-                    <h1 id="pJumboLogo">
-                        <img src="assets/my/img/logo128.png"/><br/>
-                        <span class="text-primary">N</span><span class="text-success">Wheels</span>
-                    </h1>
+                <div class="col-lg-12 text-xs-center">
+                    <div id="pJumboLogo" class="text-xs-left" style="">
+                        <span class="text-primary align-bottom">N</span><span class="text-success align-bottom">Wheels</span>
+                        <img class="logo-large" src="assets/my/img/logo128.png"/><img class="logo-small" src="assets/my/img/logo64.png"/><br/>
+                        <h2 id="pJumboTitle1" >
+                            <span class="text-orange">Reinvent</span>. 
+                            <span class="text-success">Reuse</span>. 
+                            <span class="text-primary">Share</span>. 
+                        </h2>
+                    </div>
                 </div>                
-                <div class="col-lg-9 text-xs-left">
-                    <h2 id="pJumboTitle1">
-                        <span class="text-orange">Reinvent</span>. 
-                        <span class="text-success">Reuse</span>. 
-                        <span class="text-primary">Share</span>. 
-                    </h2>
-                    <p id="pJumboTitle2">
-                        Revolutionary software ecosystem for super productive development of enterprise applications, custom and off-the-shelf products
-                    </p>
+            </div>                
+            <div class="row">
+                <div class="col-lg-12 text-xs-center">
                     <p id="pJumboTitle3" class="text-orange">
                         Deliver times faster than ever thought possible
                     </p>
-                    <p>
+                    <p id="pCallForAction">
                         <a class="btn btn-primary btn-lg" href="#" role="button">Learn More</a>
                         <a class="btn btn-success btn-lg" href="#" role="button">Get Started</a>
+                    </p>
+                    <p id="pJumboTitle2" class="text-xs-center">
+                        <span style="display:inline-block;max-width:800px;">Revolutionary software ecosystem for super productive development of enterprise applications</span>
                     </p>
                     <p id="pJumboTitle4">
                         Open source - MIT license - Targets .NET Core
