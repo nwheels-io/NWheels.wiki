@@ -56,7 +56,7 @@
             #pJumboTitle2 {
                 margin-top: 40px;
                 margin-bottom: 0;
-                font-size: 1.75rem;
+                font-size: 1.5rem;
                 font-weight: 300;
                 line-height: 1.25;
             }
@@ -87,6 +87,7 @@
                 margin-top:5px;
             }
         }
+
         @media (min-width: 429px) {
             #pJumboLogo .logo-large {
                 display:inline;
@@ -144,6 +145,7 @@
                 margin-top:50px;
             }
         }
+
 		@media (max-width: 991px) {
             nav {
                 background-color: #012c50 !important;
@@ -323,6 +325,7 @@
             background-image: -webkit-linear-gradient(135deg, #092d4c, #00539a, #0275d8);
             background-image: -o-linear-gradient(135deg, #092d4c, #00539a, #0275d8);
             background-image: linear-gradient(135deg, #092d4c, #00539a, #0275d8);
+            border-radius: 0;
         }
 
         section {
@@ -424,9 +427,73 @@
             margin: 0;
         }
 
-        .sub-jumbotron p, .technology-stack p {
+        .technology-stack p {
             margin: 0;
             padding: 0;
+        }
+
+        header.timeline {
+            padding-top: 30px;
+            padding-bottom: 10px;
+        }
+
+        table.timeline tr:first-child td {
+            padding-top:20px !important;
+        }
+
+        table.timeline td {
+            vertical-align: top;
+            line-height: 1.15;
+        }
+
+        table.timeline td.timeline-label {
+            text-align: right;
+            padding: 2px 25px 10px 2px;
+        }
+
+        table.timeline td.timeline-bullet {
+            border-left: 2px solid black;
+            padding: 0;
+        }
+
+        table.timeline td.timeline-bullet i {
+            font-size:12px;
+            margin:6px 0 0 -6px;
+        }
+
+        table.timeline td.timeline-value {
+            padding: 2px 2px 10px 20px;
+        }
+
+        header.timeline div.container {
+            padding-top:0 !important;
+        }
+
+        header.timeline ul {
+            margin-left:29px;
+            border-left:2px solid #b6bbbb;
+            list-style: none;
+        }
+
+        header.timeline li {
+            height:30px;
+        }
+
+        header.timeline li i {
+            margin-left: -46px;
+            margin-right: 20px;
+            font-size: 0.75rem;
+            color: #b6bbbb;
+        }
+
+        header.timeline li span.timeline-label {
+            position: relative;
+            right: 140px;
+        }
+
+        header.timeline li span.timeline-value {
+            position: relative;
+            left: -40px;
         }
 
         #pCommunitySubtitle {
@@ -483,6 +550,28 @@
             color: white;
         }
 */
+
+        .display-5 {
+            font-size: 2rem;
+            font-weight: 300;
+        }
+
+        .display-5 span.step-number {
+            font-weight: 400;
+            width: 2rem;
+            height: 2rem;
+            padding: 0.3rem 1rem;
+            font-size: 1.5rem;
+            line-height: 1.33;
+            border-radius: 1.9rem;
+        }
+
+        .step-number-primary {
+            color: #345e82;
+            background-color: #94d9fa;
+            border: 1px solid #94d9fa;
+        }
+
         .text-orange {
             color: #d68f4e;
         }
@@ -502,6 +591,30 @@
 
         .navbar-brand {
             font-weight: 500;
+        }
+
+        footer.footer1 {
+            background-color: #e3e4e4;
+            color: black;
+            padding:40px 15px 40px 15px;
+        }
+
+        footer.footer1 h4 {
+            color: #4d4e4e;
+            font-size:1.5rem;
+            font-weight:300;
+        }
+
+        footer.footer2 {
+            font-size:0.9rem;
+            background-color: #4d4e4e;
+            color: #efeded;
+            padding:10px 3px 10px 3px;
+            text-align: center !important;
+        }
+
+        footer.footer2 a {
+            color: #5dc9ff;
         }
 
 	</style>
@@ -577,38 +690,73 @@
                         Open source - MIT license - Targets .NET Core
                     </p>
                 </div>
-            </div>                
+            </div>
             <!--p class="text-xs-center text-uppercase">
                 The game is changing. Get ready.
             </p-->
         </div>
 	</header>
 
-    <header class="technology-stack">
-        <p id="pTechnologyStack" class="text-xs-center">
+    <header class="timeline">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2 hidden-sm-down"></div>
+                <div class="col-xs-12 col-md-8">
+                    <table class="timeline">
+                        <tr>
+                            <td class="timeline-label">October<br/>2016</td>
+                            <td class="timeline-bullet"><i class='fa fa-circle'></i></td>
+                            <td class="timeline-value">milestone Boda aimed for GA release, started with new greenfield codebase</td>
+                        </tr>
+                        <tr>
+                            <td class="timeline-label text-success">September<br/>2016</td>
+                            <td class="timeline-bullet"><i class='fa fa-circle text-success'></i></td>
+                            <td class="timeline-value text-success">milestone Afra has proved the concept with 2 proprietary real-world applications</td>
+                        </tr>
+                        <tr>
+                            <td class="timeline-label text-muted">January<br/>2015</td>
+                            <td class="timeline-bullet text-muted"><i class='fa fa-circle'></i></td>
+                            <td class="timeline-value text-muted">first line of code written for milestone Afra</td>
+                        </tr>
+                        <tr>
+                            <td class="timeline-label text-muted">December<br/>2013</td>
+                            <td class="timeline-bullet text-muted"><i class='fa fa-circle'></i></td>
+                            <td class="timeline-value text-muted">started development of Hapil, a late compilation library that supports the most innovative part of NWheels concept</td>
+                        </tr>
+                    </table>
+                    <!--ul>
+                        <li><i class='fa fa-circle'></i><span class="timeline-label">October 2014</span><span class="timeline-value">first line of code written</span></li>
+                        <li><i class='fa fa-circle'></i>September 2016 - milestone Afra proved the concept with 2 proprietary real-world applications</li>
+                        <li><i class='fa fa-circle'></i>October 2016 - milestone Boda started with new greenfield codebase</li>
+                    </ul-->
+                </div>
+                <div class="col-md-2 hidden-sm-down"></div>
+            </div>
+        </div>
+        <!--p id="pTechnologyStack" class="text-xs-center">
             <i class="fa fa-windows fa-2x"></i>
             <i class="fa fa-linux fa-2x"></i>
             <i class="fa fa-apple fa-2x "></i>
             <span style="font-size:2.0rem">iOS</span>
             <i class="fa fa-android fa-2x "></i>
             <i class="fa fa-html5 fa-2x "></i>
-        </p>
+        </p-->
     </header>
 
     <header class="important-sticky-messages">
 		<div class="container">
             <div class="card-deck-wrapper">
                 <div class="card-deck">
-                    <div class="card alert alert-warning alert-dismissible">
-                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                    <div class="card alert alert-warning">
+                        <!--button type="button" class="close" data-dismiss="alert" aria-label="Close">
                             <span aria-hidden="true">&times;</span>
-                        </button>
-                        <i class="fa fa-2x fa-warning align-middle"></i> <strong>Development in Progress</strong>: features mentioned on this website may not yet exist, or be unstable. <a href="">Read more...</a> 
+                        </button-->
+                        <i class="fa fa-2x fa-warning align-middle"></i> <strong>Milestone Boda is in early development</strong>: features mentioned on this website may not yet exist, or be unstable. <a href="">Read more...</a> 
                     </div>
-                    <div class="card alert alert-info alert-dismissible">
-                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                    <div class="card alert alert-info">
+                        <!--button type="button" class="close" data-dismiss="alert" aria-label="Close">
                             <span aria-hidden="true">&times;</span>
-                        </button>
+                        </button-->
                         <i class="fa fa-2x fa-hand-o-right align-middle"></i> <strong>Call for Contributors</strong>: we are looking forward to building a large and active open source community. <a href="#sectionCommunity">Read more...</a>  
                     </div>
                 </div>
@@ -622,6 +770,24 @@
 
 	<!-- SECTION: GET READY -->
 
+	<!-- SECTION: 123 -->
+
+	<section id="section123">
+		<div class="container">
+    		<h3 class="text-xs-center">Deliver in three steps</h3>
+            <div class="row">
+                <div class="col-xs-12 col-lg-5">
+                    <h4 class="display-5">
+                        <span class="step-number step-number-primary">1</span>
+                        Scaffold new application
+                    </h4>
+                </div>
+                <div class="col-xs-12 col-lg-7">
+                    <img src="assets/my/img/123-1.png" class="img-fluid"/>
+                </div>
+            </div>
+        </div>
+    </section>
 
 	<!-- SECTION: WHAT -->
 
@@ -1229,17 +1395,139 @@
 
 	<!-- FOOTER -->
 
+	<footer class="footer1 text-xs-center">
+        <div class="container">
+            <h4>More places to visit</h4>
+            <a target="_blank" href="https://github.com/felix-b/NWheels/wiki">Project Wiki</a>
+            -
+            <a target="_blank" href="https://groups.google.com/forum/#!forum/nwheels-project">Mailing list at Google Groups</a> 
+            -
+            <a target="_blank" href="https://github.com/felix-b/NWheels">Code repository at GitHub</a>
+            -
+            <a target="_blank" href="https://github.com/felix-b/NWheels/issues">Issue tracker</a>
+        </div>
+    </footer>
+	<footer class="footer2 text-xs-center">
+        Copyright &copy; 2016 <a target="blank" href="https://github.com/felix-b">Felix Berman</a>.
+        Code licensed under <a rel="license" target="_blank" href="https://raw.githubusercontent.com/felix-b/NWheels/master/LICENSE">MIT</a>.
+        NWheels logo and documentation licensed under <a rel="license" target="_blank" href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.            
+    </footer>
+
+<!--
 	<footer class="text-center">
 		<div class="footer-above">
+		<div class="container">
+            <div class="row">
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Server core developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little
+                            bit longer.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Server technology stack developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Client core developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-md-down"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">UI theme designer/developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+                
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Domain developer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Domain expert</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Software architect/consultant</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Application security expert</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+
+                <div class="clearfix hidden-lg-up"></div>
+
+                <div class="section-card col-xs-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="card-title">Technical writer</h4>
+                    </div>
+                    <div class="card-block">
+                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer
+                            content than the first to show that equal height action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 			<div class="container">
 				<div class="row">
-					<div class="footer-col col-md-4">
-						<h3>Location</h3>
+					<div class="col-md-4">
+						<h3>Core team</h3>
 						<p>3481 Melrose Place
 							<br>Beverly Hills, CA 90210</p>
 					</div>
-					<div class="footer-col col-md-4">
-						<h3>Around the Web</h3>
+					<div class="col-md-4">
+						<h3>Communication channels</h3>
 						<ul class="list-inline">
 							<li>
 								<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-facebook"></i></a>
@@ -1258,8 +1546,8 @@
 							</li>
 						</ul>
 					</div>
-					<div class="footer-col col-md-4">
-						<h3>About Freelancer</h3>
+					<div class="col-md-4">
+						<h3>More in the web</h3>
 						<p>Freelance is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com">Start Bootstrap</a>.</p>
 					</div>
 				</div>
@@ -1275,14 +1563,7 @@
 			</div>
 		</div>
 	</footer>
-
-	<!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
-
-	<div class="scroll-top page-scroll hidden-md-up">
-		<a class="btn btn-primary" href="#page-top">
-			<i class="fa fa-chevron-up"></i>
-		</a>
-	</div>
+-->
 
 	<!-- jQuery first, then Tether, then Bootstrap JS. -->
 
